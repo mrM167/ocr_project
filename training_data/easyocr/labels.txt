@@ -1,0 +1,323 @@
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0000.png	noba le tene Mo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0001.png	phuthegong e6
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0002.png	dintsi tse di dirwan o le
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0003.png	Polelo: Lebang Raditladi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0004.png	go ne go (lhotlhomiswa mathata
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0005.png	thata
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0006.png	Go
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0007.png	kgonega gore ka ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0008.png	Dinope
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0009.png	Montshwari Oteng
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0010.png	go kwala dibuka mo Botswana
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0011.png	mothale
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0012.png	Botswana
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0013.png	6
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0014.png	nne Ie;
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0015.png	{Jo ba go Iekwa go
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0016.png	4
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0017.png	rarabolola:
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0018.png	tlotla
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0019.png	6
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0020.png	kgolo & € tla
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0021.png	Ic
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0022.png	Mo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0023.png	Botswana;
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0024.png	go kwala
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0025.png	(u
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0026.png	Bontsi jwa bakwadi bo ne jwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0027.png	iefatshe Ia Aferika
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0028.png	dibuka gontso go
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0029.png	sa tloilwiwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0030.png	dumalana gorebukaya Botswana
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0031.png	Sebui se sengwe Rre Sebonia
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0032.png	thata Ese gorega gora bakwadi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0033.png	6 ka tswa ka di le dintsi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0034.png	Mathata
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0035.png	re
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0036.png	bakwadi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0037.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0038.png	Aferika
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0039.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0040.png	moro, {ela € le gore batho ga ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0041.png	4
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0042.png	selegae, pharologanyo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0043.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0044.png	6
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0045.png	lebaganye
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0046.png	Ie
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0047.png	mathata
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0048.png	a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0049.png	96
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0050.png	isebakebakgothadiwe goitsosa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0051.png	golang
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0052.png	fa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0053.png	gare
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0054.png	ga
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0055.png	bahumi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0056.png	le
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0057.png	itshupa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0058.png	mo tirong ya bone mo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0059.png	gjore ba kwale dibuka tse d buang
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0060.png	bahumanegi,
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0061.png	ditoropo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0062.png	Ie
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0063.png	go setseng go ama le yone tiro
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0064.png	ka ditirafalo tsa Setswana; Ga go
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0065.png	dikgaolo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0066.png	Ie
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0067.png	tsone
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0068.png	di
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0069.png	ne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0070.png	tsa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0071.png	Rre Seboni a re,kgotsa mokwadi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0072.png	Ise go ke rne le sepa sa miofuta
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0073.png	Umriakwa € le dilo tsa botlhokwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0074.png	yo eleng ene & le esi fa gare ga
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0075.png	go fitlhola
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0076.png	ba Iekgotla Ia
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0077.png	tse
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0078.png	bakwadi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0079.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0080.png	mono
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0081.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0082.png	ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0083.png	batho ba gagabo,
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0084.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0085.png	Iebagana le
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0086.png	pakwud
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0087.png	ro Botswana, (Writers
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0088.png	kwalang ka tsone_
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0089.png	mathata
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0090.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0091.png	gore
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0092.png	a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0093.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0094.png	ka kwala
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0095.png	Associafion
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0096.png	0{
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0097.png	Borswana)
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0098.png	Rre Andrew Sesinyi; yo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0099.png	sa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0100.png	jaaka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0101.png	bakwadi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0102.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0103.png	ko Yuropa,
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0104.png	(WABO) ,
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0105.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0106.png	intsha
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0107.png	mhaswe
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0108.png	tswang go
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0109.png	kwala
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0110.png	buka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0111.png	kana aoka kwala fela ka ditirafalo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0112.png	dinaleng
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0113.png	bidiwang
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0114.png	'Love on the Rocks
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0115.png	tsa Aferika
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0116.png	Mo bosherig, WABOle Natiorial
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0117.png	ne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0118.png	a re
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0119.png	Go na le dipolelo tse
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0120.png	Erile & tswelela
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0121.png	a re, dibuka ke
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0122.png	Book
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0123.png	Development Council
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0124.png	eseng tsa boammaruri tsa gore
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0125.png	tsone
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0126.png	di
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0127.png	supang mokgwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0128.png	wa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0129.png	(NBDC) Ie Botswana Library
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0130.png	ga go kitla go nna le bakwadi mo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0131.png	batho; Rre Seboni
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0132.png	0 ne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0133.png	a ipotsa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0134.png	Associafion (BLA) ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0135.png	rc
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0136.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0137.png	lefatshing lele itidimaletsengjaaka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0138.png	gore mmoki ka na mokwadi mo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0139.png	ruiaganya puisanyo € e neng ya
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0140.png	Botswana. Ga go na batho ba ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0141.png	Botewana
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0142.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0143.png	ipona
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0144.png	a wela kafa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0145.png	ishwarolwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0146.png	kwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0147.png	National
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0148.png	Museum and
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0149.png	Art Gallery
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0150.png	emeng golo g0 le gongwe ba sa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0151.png	Ketihakoring lefe mo mekgweng
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0152.png	g0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0153.png	rotloeis;a setsnaba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0154.png	le bakwadi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0155.png	tswelelepele
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0156.png	mme Botswana Ie
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0157.png	ne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0158.png	a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0159.png	re
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0160.png	morafe mono
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0161.png	g0 arrogela mokwalo wa dibuka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0162.png	yone
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0163.png	e na le mathata
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0164.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0165.png	polotk ,
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0166.png	Aenngantse
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0167.png	ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0168.png	botshelo jwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0169.png	Ie go tIhagatala
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0170.png	ro tirora
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0171.png	ya
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0172.png	selegae le itsholelo a eleng gore
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0173.png	seruropo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0174.png	le
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0175.png	jwa selegae
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0176.png	ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0177.png	teng
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0178.png	bakwadi ba dibuka ba ka kwala
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0179.png	Jkutto, boitshwaro, dikakanyo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0180.png	Bakwadi ba Botswana ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0181.png	ne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0182.png	ka sone
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0183.png	g a t
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0184.png	h e g 0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0185.png	( S €
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0186.png	d
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0187.png	ba alediwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0188.png	go busianya ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0189.png	Mme Bessie Head,
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0190.png	mokwvae
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0191.png	ganyeng
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0192.png	ne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0193.png	a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0194.png	re
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0195.png	dintlha tse di ishwanang le "kafa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0196.png	wa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0197.png	dibuka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0198.png	di
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0199.png	Je
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0200.png	dintsi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0201.png	iSk
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0202.png	310
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0203.png	" .di
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0204.png	O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0205.png	ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0206.png	kwala jang
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0207.png	ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0208.png	bakwadi ba dibukabaka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0209.png	'dirisang
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0210.png	buang
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0211.png	ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0212.png	Botswana,
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0213.png	ne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0214.png	Mar; . { ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0215.png	farologanyeng ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0216.png	ngwao ya bone mo go kwaleng;
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0217.png	tswelela ka gore, go kwala dibuka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0218.png	Uhatogaryo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0219.png	gape
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0220.png	mathata
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0221.png	8
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0222.png	Mme Bessie Head , Rre M LA
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0223.png	go ikaegile thata mo tlholegong
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0224.png	okediwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0225.png	ke
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0226.png	gore  batho
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0227.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0228.png	le
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0229.png	Kgasa, le Rre R D Molefe, Cedric
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0230.png	ya
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0231.png	morafe_
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0232.png	ne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0233.png	3
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0234.png	re
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0235.png	Mo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0236.png	bantsi mono ga ba itse go bala
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0237.png	Thobega le Rre C, Motlhasedi ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0238.png	Botswana re fitlhela go sa ame
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0239.png	Le fa go ntse jalo babui bangwe
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0240.png	morafe, fa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0241.png	mokgwa wa dilo le
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0242.png	ba
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0243.png	re
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0244.png	ba supa gore puo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0245.png	e ya
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0246.png	speakers
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0247.png	at
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0248.png	the crowd
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0249.png	them
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0250.png	D p
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0251.png	symposium
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0252.png	creative writers)
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0253.png	tne
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0255.png	one
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0256.png	of
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0257.png	to
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0258.png	Syinposium
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0259.png	On
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0260.png	creative writers
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0261.png	speakers:
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0262.png	Fa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0263.png	you
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0264.png	spectacles is the Iady 0s
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0265.png	emphasising
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0266.png	4
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0267.png	point
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0268.png	(no
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0269.png	Bontina
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0270.png	chair of
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0271.png	'
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0272.png	di
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0275.png	80
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0276.png	(MAGARENG
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0277.png	Wa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0278.png	80
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0279.png	GA BONE
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0280.png	Ka
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0281.png	DP
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0282.png	o
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0283.png	ele (goya kafa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0284.png	KE
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0285.png	WABO;
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0286.png	Ya
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0287.png	botlhokwa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0288.png	Yo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0289.png	6
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0290.png	6
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0291.png	leng
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0292.png	wa bala
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0293.png	Tumedi
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0294.png	digalase ke ene
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0295.png	K
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0296.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0297.png	tilo wa
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0298.png	mogolo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0299.png	anamang
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0300.png	Above
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0301.png	part of it
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0302.png	(among
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0303.png	Ine
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0304.png	aspiring
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0305.png	professor
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0306.png	Facing
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0307.png	listen
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0308.png	attentively
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0309.png	auring
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0310.png	the
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0311.png	Seatinolo
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0312.png	Putting
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0313.png	Tumedi;
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0314.png	the
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0315.png	BAKWADI
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0000.png	CS1428 Programming Language Translation
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0001.png	TEST [
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0002.png	Duration: 50 min
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0003.png	Total Marks: 36
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0004.png	Date: March 2026
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0005.png	Question 1[16 Marks]
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0006.png	#
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0007.png	Draw a DFA accepting the
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0009.png	a. [2]
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0010.png	6)
