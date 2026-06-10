@@ -268,7 +268,7 @@
       1771,
       833
     ],
-    "correct": "kgolo & € tla",
+    "correct": "kgolo & â‚¬ tla",
     "conf": 0.769,
     "timestamp": "2026-06-07T06:28:57.855876"
   },
@@ -528,7 +528,7 @@
       649,
       1044
     ],
-    "correct": "moro, {ela € le gore batho ga ba",
+    "correct": "moro, {ela â‚¬ le gore batho ga ba",
     "conf": 0.247,
     "timestamp": "2026-06-07T06:29:01.513078"
   },
@@ -957,7 +957,7 @@
       1309,
       1225
     ],
-    "correct": "Umriakwa € le dilo tsa botlhokwa",
+    "correct": "Umriakwa â‚¬ le dilo tsa botlhokwa",
     "conf": 0.638,
     "timestamp": "2026-06-07T06:29:02.456904"
   },
@@ -1815,7 +1815,7 @@
       648,
       1680
     ],
-    "correct": "ruiaganya puisanyo € e neng ya",
+    "correct": "ruiaganya puisanyo â‚¬ e neng ya",
     "conf": 0.455,
     "timestamp": "2026-06-07T06:29:04.964409"
   },
@@ -2413,7 +2413,7 @@
       1881,
       1976
     ],
-    "correct": "( S €",
+    "correct": "( S â‚¬",
     "conf": 0.14,
     "timestamp": "2026-06-07T06:29:06.526112"
   },
@@ -4197,5 +4197,5785 @@
     "correct": "6)",
     "conf": 0.561,
     "timestamp": "2026-06-07T07:30:15.458351"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0000.png",
+    "bbox": [
+      1440,
+      53,
+      1704,
+      104
+    ],
+    "correct": "January, 1966",
+    "easy_text": "January, 1966",
+    "tess_text": "January, 1966",
+    "ocr_text": "January, 1966",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:52:46.034612"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0001.png",
+    "bbox": [
+      778,
+      87,
+      1019,
+      137
+    ],
+    "correct": "KUTLWANO",
+    "easy_text": "KUTLWANO",
+    "tess_text": "KUTLWANO",
+    "ocr_text": "KUTLWANO",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:52:48.222855"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0002.png",
+    "bbox": [
+      111,
+      117,
+      158,
+      156
+    ],
+    "correct": "20",
+    "easy_text": "20",
+    "tess_text": "20",
+    "ocr_text": "20",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:52:50.263289"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0003.png",
+    "bbox": [
+      125,
+      215,
+      453,
+      295
+    ],
+    "correct": "DIPELESA",
+    "easy_text": "DIPELESA",
+    "tess_text": "DIPELESA",
+    "ocr_text": "DIPELESA",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:52:55.053405"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0004.png",
+    "bbox": [
+      470,
+      204,
+      842,
+      280
+    ],
+    "correct": "DI LETSWE",
+    "easy_text": "DI LETSWE",
+    "tess_text": "DI LETSWE",
+    "ocr_text": "DI LETSWE",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:52:57.424336"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0005.png",
+    "bbox": [
+      862,
+      182,
+      1273,
+      266
+    ],
+    "correct": "KE MOPALO",
+    "easy_text": "KE MOPALO",
+    "tess_text": "KE MOPALO",
+    "ocr_text": "KE MOPALO",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:52:59.963161"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0006.png",
+    "bbox": [
+      137,
+      285,
+      1678,
+      492
+    ],
+    "correct": "Puso e Hira Diterekere go Lemela ba",
+    "easy_text": "Puso e Hira Diterekere go Lemela ba",
+    "tess_text": "Puso e Hira Diterekere go Lemela ha",
+    "ocr_text": "Puso e Hira Diterekere go Lemela ba",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:53:04.271907"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0007.png",
+    "bbox": [
+      260,
+      450,
+      1566,
+      642
+    ],
+    "correct": "ba Ikwadisitseng mo Balemising",
+    "easy_text": "ba Ikwadisitseng mo Balemising",
+    "tess_text": "be Ikwadisitseng mo Balemising",
+    "ocr_text": "ba Ikwadisitseng mo Balemising",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:53:07.378139"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0008.png",
+    "bbox": [
+      1088,
+      662,
+      1403,
+      731
+    ],
+    "correct": "Ngwanatsele,",
+    "easy_text": "Ngwanatsele,",
+    "tess_text": "Ngwanatsele,",
+    "ocr_text": "Ngwanatsele,",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:10.229007"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0009.png",
+    "bbox": [
+      1422,
+      668,
+      1538,
+      709
+    ],
+    "correct": "mme",
+    "easy_text": "mme",
+    "tess_text": "mme",
+    "ocr_text": "mme",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:12.298836"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0010.png",
+    "bbox": [
+      1559,
+      656,
+      1624,
+      705
+    ],
+    "correct": "ka",
+    "easy_text": "ka",
+    "tess_text": "ka",
+    "ocr_text": "ka",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:14.309503"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0011.png",
+    "bbox": [
+      1646,
+      659,
+      1715,
+      704
+    ],
+    "correct": "bo-",
+    "easy_text": "bo-",
+    "tess_text": "bo-",
+    "ocr_text": "bo-",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:16.440421"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0012.png",
+    "bbox": [
+      109,
+      689,
+      500,
+      777
+    ],
+    "correct": "PULA ya ntlha",
+    "easy_text": "PULA ya ntlha",
+    "tess_text": "PULA ya ntlha",
+    "ocr_text": "PULA ya ntlha\nfofo ha Tenha",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:53:18.855681"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0013.png",
+    "bbox": [
+      509,
+      693,
+      656,
+      744
+    ],
+    "correct": "e nele",
+    "easy_text": "e nele",
+    "tess_text": "e nele",
+    "ocr_text": "e nele",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:20.897896"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0014.png",
+    "bbox": [
+      672,
+      698,
+      743,
+      737
+    ],
+    "correct": "mo",
+    "easy_text": "mo",
+    "tess_text": "mo",
+    "ocr_text": "mo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:23.018374"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0015.png",
+    "bbox": [
+      756,
+      681,
+      985,
+      747
+    ],
+    "correct": "kgweding",
+    "easy_text": "kgweding",
+    "tess_text": "kgweding",
+    "ocr_text": "kgweding",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:28.799594"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0016.png",
+    "bbox": [
+      1074,
+      701,
+      1718,
+      775
+    ],
+    "correct": "lemela batho ba ba ikwadi-",
+    "easy_text": "lemela batho ba ba ikwadi-",
+    "tess_text": "",
+    "ocr_text": "lemela batho ba ba ikwadi-",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T07:53:31.605017"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0017.png",
+    "bbox": [
+      176,
+      726,
+      1067,
+      801
+    ],
+    "correct": "fefo ba Lephata la Temo ba emelela_go",
+    "easy_text": "fefo ba Lephata la Temo ba emelela_go",
+    "tess_text": "",
+    "ocr_text": "fefo ba Lephata la Temo ba emelela go",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T07:53:35.015366"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0018.png",
+    "bbox": [
+      1303,
+      761,
+      1368,
+      810
+    ],
+    "correct": "ka",
+    "easy_text": "ka",
+    "tess_text": "ka",
+    "ocr_text": "ka",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:36.986871"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0019.png",
+    "bbox": [
+      1440,
+      747,
+      1722,
+      816
+    ],
+    "correct": "tlhaloganya",
+    "easy_text": "tlhaloganya",
+    "tess_text": "",
+    "ocr_text": "tlhaloganya",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T07:53:39.427859"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0020.png",
+    "bbox": [
+      233,
+      793,
+      376,
+      842
+    ],
+    "correct": "maina",
+    "easy_text": "maina",
+    "tess_text": "maina",
+    "ocr_text": "maina",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:41.970828"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0021.png",
+    "bbox": [
+      395,
+      801,
+      465,
+      837
+    ],
+    "correct": "mo",
+    "easy_text": "mo",
+    "tess_text": "mo",
+    "ocr_text": "mo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:44.189820"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0022.png",
+    "bbox": [
+      485,
+      785,
+      736,
+      838
+    ],
+    "correct": "Balemising",
+    "easy_text": "Balemising",
+    "tess_text": "Balemising",
+    "ocr_text": "Balemising",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:46.396046"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0023.png",
+    "bbox": [
+      753,
+      781,
+      814,
+      830
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "ba",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:48.722677"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0024.png",
+    "bbox": [
+      827,
+      769,
+      1038,
+      832
+    ],
+    "correct": "dikgaolo.",
+    "easy_text": "dikgaolo.",
+    "tess_text": "dik gaolo.",
+    "ocr_text": "PIOU\ndik gaolo.",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T07:53:50.975258"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0025.png",
+    "bbox": [
+      1049,
+      769,
+      1297,
+      822
+    ],
+    "correct": "E ne ya re",
+    "easy_text": "E ne ya re",
+    "tess_text": "E ne yare",
+    "ocr_text": "E ne ya re",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:53:53.136210"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0026.png",
+    "bbox": [
+      1373,
+      765,
+      1438,
+      814
+    ],
+    "correct": "go",
+    "easy_text": "go",
+    "tess_text": "go",
+    "ocr_text": "go",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:53:55.142553"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0027.png",
+    "bbox": [
+      109,
+      793,
+      219,
+      854
+    ],
+    "correct": "leng",
+    "easy_text": "leng",
+    "tess_text": "",
+    "ocr_text": "leng",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T07:53:57.143185"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0028.png",
+    "bbox": [
+      596,
+      796,
+      1723,
+      885
+    ],
+    "correct": "le onaditse diruiwa ka mopalo mo dipelesa di sa\nlitorolr tse ditona",
+    "easy_text": "Tesonaditse diruiwa ka mopalo mo dipelesa di sa",
+    "tess_text": "",
+    "ocr_text": "le onaditse diruiwa ka mopalo mo dipelesa di sa\nlitorolr tse ditona",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T07:57:28.637850"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0029.png",
+    "bbox": [
+      110,
+      838,
+      593,
+      892
+    ],
+    "correct": "fa leuba la dingwaga",
+    "easy_text": "fa leuba la dingwaga",
+    "tess_text": "fa leuba la dingwaga",
+    "ocr_text": "fa leuba la dingwaga",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:57:33.618189"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0030.png",
+    "bbox": [
+      1029,
+      875,
+      1061,
+      912
+    ],
+    "correct": "a",
+    "easy_text": "a",
+    "tess_text": "a",
+    "ocr_text": "a",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:57:35.762272"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0031.png",
+    "bbox": [
+      1083,
+      860,
+      1189,
+      913
+    ],
+    "correct": "hira",
+    "easy_text": "hira",
+    "tess_text": "hira",
+    "ocr_text": "hira",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:57:38.937049"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0032.png",
+    "bbox": [
+      1209,
+      849,
+      1454,
+      910
+    ],
+    "correct": "diterekere",
+    "easy_text": "diterekere",
+    "tess_text": "diterekere",
+    "ocr_text": "diterekere",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:57:42.175889"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0033.png",
+    "bbox": [
+      1471,
+      851,
+      1550,
+      900
+    ],
+    "correct": "tse",
+    "easy_text": "tse",
+    "tess_text": "tse",
+    "ocr_text": "tse",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:57:44.251106"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0034.png",
+    "bbox": [
+      1569,
+      847,
+      1720,
+      898
+    ],
+    "correct": "ditona",
+    "easy_text": "ditona",
+    "tess_text": "ditona",
+    "ocr_text": "ditona",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:57:48.016114"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0035.png",
+    "bbox": [
+      112,
+      866,
+      1011,
+      945
+    ],
+    "correct": "nonofang go goga megoma, Goromente",
+    "easy_text": "nonofang go goga megoma, Goromente",
+    "tess_text": "",
+    "ocr_text": "nonofang go goga megoma, Goromente",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T07:57:51.732289"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0036.png",
+    "bbox": [
+      1076,
+      906,
+      1262,
+      959
+    ],
+    "correct": "di le 16.",
+    "easy_text": "di le 16.",
+    "tess_text": "di le 16.",
+    "ocr_text": "di le 16.",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:57:54.988811"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0037.png",
+    "bbox": [
+      1275,
+      893,
+      1721,
+      954
+    ],
+    "correct": "Di ne tsa abiwa ka",
+    "easy_text": "Di ne tsa abiwa ka",
+    "tess_text": "Di ne tsa abiwa ka",
+    "ocr_text": "Di ne tsa abiwa ka",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:57:59.969409"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0038.png",
+    "bbox": [
+      112,
+      930,
+      352,
+      986
+    ],
+    "correct": "tse dincha",
+    "easy_text": "tse dincha",
+    "tess_text": "tse dincha",
+    "ocr_text": "tse dincha",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:02.182125"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0039.png",
+    "bbox": [
+      362,
+      937,
+      509,
+      986
+    ],
+    "correct": "mo go",
+    "easy_text": "mo go",
+    "tess_text": "mo go",
+    "ocr_text": "go",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:58:04.480511"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0040.png",
+    "bbox": [
+      514,
+      910,
+      1069,
+      989
+    ],
+    "correct": "boo-ra-Massey-Ferguson",
+    "easy_text": "boo-ra-Massey-Ferguson",
+    "tess_text": "",
+    "ocr_text": "boo-ra-Massey-Ferguson",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T07:58:07.434191"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0041.png",
+    "bbox": [
+      113,
+      975,
+      573,
+      1038
+    ],
+    "correct": "dikgaolo tsotlhe tsa",
+    "easy_text": "dikgaolo tsotlhe tsa",
+    "tess_text": "dikgaolo tsotlhe tsa",
+    "ocr_text": "dikgaolo tsotlhe tsa",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:09.546009"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0042.png",
+    "bbox": [
+      586,
+      975,
+      819,
+      1019
+    ],
+    "correct": "Botswana.",
+    "easy_text": "Botswana:",
+    "tess_text": "Botswana.",
+    "ocr_text": "Botswana.",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:58:13.222153"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0043.png",
+    "bbox": [
+      305,
+      1075,
+      346,
+      1111
+    ],
+    "correct": "le",
+    "easy_text": "le",
+    "tess_text": "le",
+    "ocr_text": "le",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:15.217527"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0044.png",
+    "bbox": [
+      360,
+      1076,
+      417,
+      1108
+    ],
+    "correct": "tse",
+    "easy_text": "tse",
+    "tess_text": "tse",
+    "ocr_text": "tse",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:16.815681"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0045.png",
+    "bbox": [
+      432,
+      1067,
+      502,
+      1109
+    ],
+    "correct": "150",
+    "easy_text": "150",
+    "tess_text": "150",
+    "ocr_text": "150",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:18.865582"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0046.png",
+    "bbox": [
+      516,
+      1071,
+      575,
+      1107
+    ],
+    "correct": "tse",
+    "easy_text": "tse",
+    "tess_text": "tse",
+    "ocr_text": "tse",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:21.345086"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0047.png",
+    "bbox": [
+      590,
+      1067,
+      631,
+      1105
+    ],
+    "correct": "di",
+    "easy_text": "di",
+    "tess_text": "di",
+    "ocr_text": "di",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:23.379293"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0048.png",
+    "bbox": [
+      645,
+      1066,
+      805,
+      1108
+    ],
+    "correct": "ruilweng",
+    "easy_text": "ruilweng",
+    "tess_text": "ruilweng",
+    "ocr_text": "ruilweng",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:26.792329"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0049.png",
+    "bbox": [
+      820,
+      1066,
+      867,
+      1098
+    ],
+    "correct": "ke",
+    "easy_text": "ke",
+    "tess_text": "ke",
+    "ocr_text": "ke",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:29.135466"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0050.png",
+    "bbox": [
+      957,
+      1066,
+      1014,
+      1096
+    ],
+    "correct": "na,",
+    "easy_text": "na,",
+    "tess_text": "na,",
+    "ocr_text": "na,",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:31.129744"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0051.png",
+    "bbox": [
+      1032,
+      1056,
+      1148,
+      1093
+    ],
+    "correct": "Banka",
+    "easy_text": "Banka",
+    "tess_text": "Banka",
+    "ocr_text": "Banka",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:33.043810"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0052.png",
+    "bbox": [
+      1163,
+      1058,
+      1214,
+      1095
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "ya",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:35.123519"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0053.png",
+    "bbox": [
+      1228,
+      1045,
+      1380,
+      1088
+    ],
+    "correct": "Sechaba",
+    "easy_text": "Sechaba",
+    "tess_text": "Sechaba",
+    "ocr_text": "Sechaba",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:37.514475"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0054.png",
+    "bbox": [
+      1394,
+      1048,
+      1445,
+      1087
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "ya",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:39.226405"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0055.png",
+    "bbox": [
+      1459,
+      1036,
+      1683,
+      1081
+    ],
+    "correct": "Ditlhabololo",
+    "easy_text": "Ditlhabololo",
+    "tess_text": "Ditlhabololo",
+    "ocr_text": "Ditlhabololo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:41.828187"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0056.png",
+    "bbox": [
+      1698,
+      1047,
+      1722,
+      1076
+    ],
+    "correct": "e",
+    "easy_text": "e",
+    "tess_text": "e",
+    "ocr_text": "e",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:43.721378"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0057.png",
+    "bbox": [
+      160,
+      1076,
+      294,
+      1119
+    ],
+    "correct": "Mmogo",
+    "easy_text": "Mmogo",
+    "tess_text": "Mmogo",
+    "ocr_text": "Mmogo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:46.675829"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0058.png",
+    "bbox": [
+      436,
+      1106,
+      619,
+      1151
+    ],
+    "correct": "le   (bontsi",
+    "easy_text": "le   (bontsi",
+    "tess_text": "le ( bontsi",
+    "ocr_text": "le (bontsi",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:58:50.677379"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0059.png",
+    "bbox": [
+      627,
+      1101,
+      868,
+      1142
+    ],
+    "correct": "e le tsa bale-",
+    "easy_text": "e le tsa bale-",
+    "tess_text": "e le tsa bale-",
+    "ocr_text": "e le tsa bale-",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:53.973600"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0060.png",
+    "bbox": [
+      959,
+      1104,
+      1004,
+      1133
+    ],
+    "correct": "ne",
+    "easy_text": "ne",
+    "tess_text": "ne",
+    "ocr_text": "ne",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:56.075953"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0061.png",
+    "bbox": [
+      1020,
+      1101,
+      1071,
+      1140
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "ya",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:58:58.122602"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0062.png",
+    "bbox": [
+      1085,
+      1083,
+      1324,
+      1134
+    ],
+    "correct": "aba  R30,000",
+    "easy_text": "aba  R30,000",
+    "tess_text": "aba R30,000",
+    "ocr_text": "aba R30,000",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:01.420038"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0063.png",
+    "bbox": [
+      1337,
+      1091,
+      1390,
+      1130
+    ],
+    "correct": "go",
+    "easy_text": "g0",
+    "tess_text": "go",
+    "ocr_text": "go",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:59:03.331923"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0064.png",
+    "bbox": [
+      1404,
+      1081,
+      1555,
+      1120
+    ],
+    "correct": "dirisiwa",
+    "easy_text": "dirisiwa",
+    "tess_text": "‘dirisiwa",
+    "ocr_text": "dirisiwa",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:59:07.333683"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0065.png",
+    "bbox": [
+      1573,
+      1086,
+      1632,
+      1117
+    ],
+    "correct": "mo",
+    "easy_text": "mo",
+    "tess_text": "mo",
+    "ocr_text": "mo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:08.953605"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0066.png",
+    "bbox": [
+      1648,
+      1081,
+      1725,
+      1118
+    ],
+    "correct": "khi-",
+    "easy_text": "khi-",
+    "tess_text": "khi-",
+    "ocr_text": "khi-",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:11.767699"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0067.png",
+    "bbox": [
+      119,
+      1116,
+      219,
+      1159
+    ],
+    "correct": "baagi",
+    "easy_text": "baagi",
+    "tess_text": "baagi",
+    "ocr_text": "baagi",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:14.006701"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0068.png",
+    "bbox": [
+      230,
+      1112,
+      430,
+      1152
+    ],
+    "correct": "ba   lefatshe",
+    "easy_text": "ba   lefatshe",
+    "tess_text": "ba lefatshe",
+    "ocr_text": "ba lefatshe",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:16.990743"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0069.png",
+    "bbox": [
+      1114,
+      1132,
+      1257,
+      1171
+    ],
+    "correct": "letsema.",
+    "easy_text": "letsema_",
+    "tess_text": "letsema.",
+    "ocr_text": "letsema.",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:59:19.771785"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0070.png",
+    "bbox": [
+      1274,
+      1119,
+      1610,
+      1167
+    ],
+    "correct": "Diterekere tsotlhe",
+    "easy_text": "Diterekere tsotlhe",
+    "tess_text": "Diterekere tsotlhe",
+    "ocr_text": "Diterekere tsotlhe",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:25.962348"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0071.png",
+    "bbox": [
+      1617,
+      1120,
+      1725,
+      1156
+    ],
+    "correct": "tse di",
+    "easy_text": "tse di",
+    "tess_text": "tse di",
+    "ocr_text": "tse di",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:27.978347"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0072.png",
+    "bbox": [
+      119,
+      1157,
+      168,
+      1193
+    ],
+    "correct": "mi",
+    "easy_text": "mi",
+    "tess_text": "mi",
+    "ocr_text": "mi",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:29.916685"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0073.png",
+    "bbox": [
+      184,
+      1158,
+      227,
+      1190
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "ba",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:31.826391"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0074.png",
+    "bbox": [
+      242,
+      1146,
+      496,
+      1191
+    ],
+    "correct": "Batswana), di",
+    "easy_text": "Batswana) , di",
+    "tess_text": "Batswana), di",
+    "ocr_text": "Batswana), di",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T07:59:34.992134"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0075.png",
+    "bbox": [
+      508,
+      1148,
+      627,
+      1185
+    ],
+    "correct": "ne tsa",
+    "easy_text": "ne tsa",
+    "tess_text": "ne tsa",
+    "ocr_text": "ne tsa",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:37.719694"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0076.png",
+    "bbox": [
+      637,
+      1146,
+      737,
+      1183
+    ],
+    "correct": "tsena",
+    "easy_text": "tsena",
+    "tess_text": "tsena",
+    "ocr_text": "tsena",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:39.626919"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0077.png",
+    "bbox": [
+      749,
+      1142,
+      868,
+      1181
+    ],
+    "correct": "mo le-",
+    "easy_text": "mo le-",
+    "tess_text": "mo le-",
+    "ocr_text": "mo le-",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:43.201703"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0078.png",
+    "bbox": [
+      958,
+      1140,
+      1103,
+      1179
+    ],
+    "correct": "rong ya",
+    "easy_text": "rong ya",
+    "tess_text": "rong ya",
+    "ocr_text": "rong ya",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:46.235623"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0079.png",
+    "bbox": [
+      1445,
+      1163,
+      1492,
+      1202
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "ba",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:47.850697"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0080.png",
+    "bbox": [
+      1511,
+      1161,
+      1660,
+      1199
+    ],
+    "correct": "duetswe",
+    "easy_text": "duetswe",
+    "tess_text": "duetswe",
+    "ocr_text": "duetswe",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:50.947126"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0081.png",
+    "bbox": [
+      1676,
+      1161,
+      1725,
+      1197
+    ],
+    "correct": "ka",
+    "easy_text": "ka",
+    "tess_text": "ka",
+    "ocr_text": "ka",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:52.886715"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0082.png",
+    "bbox": [
+      116,
+      1187,
+      372,
+      1235
+    ],
+    "correct": "shukashukeng",
+    "easy_text": "shukashukeng",
+    "tess_text": "shukashukeng",
+    "ocr_text": "shukashukeng",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:55.146271"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0083.png",
+    "bbox": [
+      383,
+      1191,
+      424,
+      1228
+    ],
+    "correct": "la",
+    "easy_text": "la",
+    "tess_text": "la",
+    "ocr_text": "la",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T07:59:57.148101"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0084.png",
+    "bbox": [
+      438,
+      1193,
+      489,
+      1232
+    ],
+    "correct": "go",
+    "easy_text": "g0",
+    "tess_text": "go",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:00:39.910136"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0085.png",
+    "bbox": [
+      506,
+      1187,
+      598,
+      1226
+    ],
+    "correct": "beela",
+    "easy_text": "beela",
+    "tess_text": "beela",
+    "ocr_text": "beela",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:00:41.916773"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0086.png",
+    "bbox": [
+      614,
+      1183,
+      719,
+      1222
+    ],
+    "correct": "batho",
+    "easy_text": "batho",
+    "tess_text": "batho",
+    "ocr_text": "batho",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:00:45.375453"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0087.png",
+    "bbox": [
+      733,
+      1181,
+      860,
+      1220
+    ],
+    "correct": "ditema.",
+    "easy_text": "ditema_",
+    "tess_text": "ditema.",
+    "ocr_text": "ditema.",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:00:48.562308"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0088.png",
+    "bbox": [
+      958,
+      1174,
+      1128,
+      1216
+    ],
+    "correct": "hirilweng",
+    "easy_text": "hirilweng",
+    "tess_text": "hirilweng",
+    "ocr_text": "hirilweng",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:00:51.749948"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0089.png",
+    "bbox": [
+      1145,
+      1172,
+      1237,
+      1214
+    ],
+    "correct": "beng",
+    "easy_text": "beng",
+    "tess_text": "beng",
+    "ocr_text": "beng",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:00:53.668760"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0090.png",
+    "bbox": [
+      1259,
+      1169,
+      1308,
+      1206
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "ba",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:00:55.572727"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0091.png",
+    "bbox": [
+      1322,
+      1167,
+      1427,
+      1204
+    ],
+    "correct": "tsone",
+    "easy_text": "tsone",
+    "tess_text": "tsone",
+    "ocr_text": "tsone",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:00:57.257610"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0092.png",
+    "bbox": [
+      115,
+      1227,
+      350,
+      1276
+    ],
+    "correct": "Go nonotsha",
+    "easy_text": "Go nonotsha",
+    "tess_text": "Go nonotsha",
+    "ocr_text": "Go nonotsha",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:00:59.597152"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0093.png",
+    "bbox": [
+      361,
+      1228,
+      512,
+      1271
+    ],
+    "correct": "Puso go",
+    "easy_text": "Puso g0",
+    "tess_text": "Puso go",
+    "ocr_text": "Puso go",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:01:01.676154"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0094.png",
+    "bbox": [
+      522,
+      1222,
+      778,
+      1263
+    ],
+    "correct": "thusa sechaba",
+    "easy_text": "thusa sechaba",
+    "tess_text": "thusa sechaba",
+    "ocr_text": "thusa sechaba",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:01:04.098724"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0095.png",
+    "bbox": [
+      792,
+      1222,
+      868,
+      1263
+    ],
+    "correct": "jaa-",
+    "easy_text": "jaa-",
+    "tess_text": "jaa-",
+    "ocr_text": "jaa-",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:01:06.206959"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0096.png",
+    "bbox": [
+      959,
+      1213,
+      1051,
+      1256
+    ],
+    "correct": "madi",
+    "easy_text": "madi",
+    "tess_text": "madi",
+    "ocr_text": "madi",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:01:08.306379"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0097.png",
+    "bbox": [
+      1066,
+      1221,
+      1100,
+      1248
+    ],
+    "correct": "a.",
+    "easy_text": "a.",
+    "tess_text": "a.",
+    "ocr_text": "a.",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:01:09.916530"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0098.png",
+    "bbox": [
+      944,
+      1721,
+      1058,
+      1897
+    ],
+    "correct": "",
+    "easy_text": "",
+    "tess_text": "",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_empty",
+    "timestamp": "2026-06-08T08:02:14.932654"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0099.png",
+    "bbox": [
+      118,
+      2238,
+      180,
+      2264
+    ],
+    "correct": "Five",
+    "easy_text": "Flve",
+    "tess_text": "Five",
+    "ocr_text": "Five",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:02:16.729220"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0100.png",
+    "bbox": [
+      190,
+      2236,
+      225,
+      2264
+    ],
+    "correct": "of",
+    "easy_text": "of",
+    "tess_text": "of",
+    "ocr_text": "of",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:18.772354"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0101.png",
+    "bbox": [
+      235,
+      2236,
+      282,
+      2267
+    ],
+    "correct": "the",
+    "easy_text": "the",
+    "tess_text": "the",
+    "ocr_text": "the",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:20.734024"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0102.png",
+    "bbox": [
+      292,
+      2236,
+      329,
+      2267
+    ],
+    "correct": "16",
+    "easy_text": "16",
+    "tess_text": "16",
+    "ocr_text": "16",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:22.694621"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0103.png",
+    "bbox": [
+      339,
+      2238,
+      394,
+      2262
+    ],
+    "correct": "new",
+    "easy_text": "new",
+    "tess_text": "new",
+    "ocr_text": "new",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:24.600850"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0104.png",
+    "bbox": [
+      407,
+      2234,
+      628,
+      2264
+    ],
+    "correct": "Massey-Ferguson",
+    "easy_text": "Massey-Ferguson",
+    "tess_text": "Massey-Ferguson",
+    "ocr_text": "Massey-Ferguson",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:27.084188"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0105.png",
+    "bbox": [
+      640,
+      2236,
+      744,
+      2262
+    ],
+    "correct": "tractors",
+    "easy_text": "tractors",
+    "tess_text": "tractors",
+    "ocr_text": "tractors",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:29.316225"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0106.png",
+    "bbox": [
+      755,
+      2234,
+      830,
+      2264
+    ],
+    "correct": "hired",
+    "easy_text": "hired",
+    "tess_text": "hired",
+    "ocr_text": "hired",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:31.225838"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0107.png",
+    "bbox": [
+      840,
+      2236,
+      877,
+      2264
+    ],
+    "correct": "by",
+    "easy_text": "by",
+    "tess_text": "by",
+    "ocr_text": "by",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:33.147509"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0108.png",
+    "bbox": [
+      967,
+      2234,
+      1008,
+      2260
+    ],
+    "correct": "Ke",
+    "easy_text": "Ke",
+    "tess_text": "Ke",
+    "ocr_text": "Ke",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:35.109259"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0109.png",
+    "bbox": [
+      1023,
+      2231,
+      1125,
+      2268
+    ],
+    "correct": "dingwe",
+    "easy_text": "dingwe",
+    "tess_text": "dingwe",
+    "ocr_text": "dingwe",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:37.037427"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0110.png",
+    "bbox": [
+      1139,
+      2236,
+      1182,
+      2260
+    ],
+    "correct": "tsa",
+    "easy_text": "tsa",
+    "tess_text": "tsa",
+    "ocr_text": "tsa",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:39.116115"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0111.png",
+    "bbox": [
+      1199,
+      2234,
+      1336,
+      2262
+    ],
+    "correct": "diterekere",
+    "easy_text": "diterekcre",
+    "tess_text": "diterekere",
+    "ocr_text": "diterekere",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:02:41.198417"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0112.png",
+    "bbox": [
+      1352,
+      2238,
+      1395,
+      2262
+    ],
+    "correct": "tse",
+    "easy_text": "tse",
+    "tess_text": "tse",
+    "ocr_text": "tse",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:43.828134"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0113.png",
+    "bbox": [
+      1413,
+      2236,
+      1446,
+      2264
+    ],
+    "correct": "di",
+    "easy_text": "di",
+    "tess_text": "di",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:02:46.256335"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0114.png",
+    "bbox": [
+      1463,
+      2240,
+      1530,
+      2267
+    ],
+    "correct": "neng",
+    "easy_text": "neng",
+    "tess_text": "neng",
+    "ocr_text": "neng",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:48.319791"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0115.png",
+    "bbox": [
+      1546,
+      2236,
+      1581,
+      2264
+    ],
+    "correct": "di",
+    "easy_text": "dl",
+    "tess_text": "di",
+    "ocr_text": "di",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:02:50.461070"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0116.png",
+    "bbox": [
+      1595,
+      2236,
+      1696,
+      2264
+    ],
+    "correct": "hirilwe",
+    "easy_text": "hirilwe",
+    "tess_text": "hirilwe",
+    "ocr_text": "hirilwe",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:52.742072"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0117.png",
+    "bbox": [
+      1710,
+      2234,
+      1745,
+      2260
+    ],
+    "correct": "ke",
+    "easy_text": "ke",
+    "tess_text": "ke",
+    "ocr_text": "ke",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:54.822311"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0118.png",
+    "bbox": [
+      118,
+      2277,
+      163,
+      2303
+    ],
+    "correct": "the",
+    "easy_text": "the",
+    "tess_text": "the",
+    "ocr_text": "the",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:57.057328"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0119.png",
+    "bbox": [
+      173,
+      2275,
+      329,
+      2305
+    ],
+    "correct": "Department",
+    "easy_text": "Department",
+    "tess_text": "Department",
+    "ocr_text": "Department",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:02:59.178658"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0120.png",
+    "bbox": [
+      341,
+      2273,
+      374,
+      2299
+    ],
+    "correct": "of",
+    "easy_text": "of",
+    "tess_text": "of",
+    "ocr_text": "of",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:01.818821"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0121.png",
+    "bbox": [
+      387,
+      2268,
+      541,
+      2305
+    ],
+    "correct": "Agriculture",
+    "easy_text": "Agricullure",
+    "tess_text": "Agriculture",
+    "ocr_text": "Agriculture",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:03:03.771041"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0122.png",
+    "bbox": [
+      550,
+      2271,
+      611,
+      2299
+    ],
+    "correct": "with",
+    "easy_text": "with",
+    "tess_text": "with",
+    "ocr_text": "with",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:06.115479"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0123.png",
+    "bbox": [
+      651,
+      2269,
+      832,
+      2305
+    ],
+    "correct": "loan granted",
+    "easy_text": "Ioan   granted",
+    "tess_text": "loan granted",
+    "ocr_text": "loan granted",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:03:08.134583"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0124.png",
+    "bbox": [
+      840,
+      2273,
+      877,
+      2301
+    ],
+    "correct": "by",
+    "easy_text": "by",
+    "tess_text": "by",
+    "ocr_text": "by",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:10.142486"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0125.png",
+    "bbox": [
+      967,
+      2260,
+      1037,
+      2287
+    ],
+    "correct": "Puso",
+    "easy_text": "Puso",
+    "tess_text": "Puso",
+    "ocr_text": "Puso",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:12.113595"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0126.png",
+    "bbox": [
+      1045,
+      2265,
+      1082,
+      2289
+    ],
+    "correct": "go",
+    "easy_text": "g0",
+    "tess_text": "go",
+    "ocr_text": "go",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:03:14.303636"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0127.png",
+    "bbox": [
+      1090,
+      2257,
+      1198,
+      2293
+    ],
+    "correct": "thologa",
+    "easy_text": "thologa",
+    "tess_text": "",
+    "ocr_text": "thologa",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:03:16.257727"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0128.png",
+    "bbox": [
+      1207,
+      2260,
+      1313,
+      2287
+    ],
+    "correct": "sechaba",
+    "easy_text": "sechaba",
+    "tess_text": "‘sechaba",
+    "ocr_text": "sechaba",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:03:18.289181"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0129.png",
+    "bbox": [
+      1325,
+      2261,
+      1486,
+      2294
+    ],
+    "correct": "mo temong",
+    "easy_text": "mo temong",
+    "tess_text": "mo temong",
+    "ocr_text": "mo temong",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:20.289492"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0130.png",
+    "bbox": [
+      1493,
+      2267,
+      1530,
+      2291
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "ya",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:22.258133"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0131.png",
+    "bbox": [
+      1540,
+      2260,
+      1702,
+      2291
+    ],
+    "correct": "botshelo jo",
+    "easy_text": "botshelo jo",
+    "tess_text": "botshelo jo",
+    "ocr_text": "botshelo jo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:24.275479"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0132.png",
+    "bbox": [
+      1710,
+      2260,
+      1747,
+      2287
+    ],
+    "correct": "bo",
+    "easy_text": "bo",
+    "tess_text": "bo",
+    "ocr_text": "bo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:26.460394"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0133.png",
+    "bbox": [
+      964,
+      2282,
+      1159,
+      2319
+    ],
+    "correct": "swafaditsweng",
+    "easy_text": "swafaditsweng",
+    "tess_text": "swafaditsweng",
+    "ocr_text": "swafaditsweng",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:28.367303"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0134.png",
+    "bbox": [
+      1174,
+      2287,
+      1211,
+      2314
+    ],
+    "correct": "ke",
+    "easy_text": "kc",
+    "tess_text": "ke",
+    "ocr_text": "ke",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:03:30.398822"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0135.png",
+    "bbox": [
+      1223,
+      2287,
+      1309,
+      2314
+    ],
+    "correct": "leuba.",
+    "easy_text": "leuba.",
+    "tess_text": "leuba.",
+    "ocr_text": "leuba.",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:32.007385"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0136.png",
+    "bbox": [
+      1323,
+      2285,
+      1362,
+      2314
+    ],
+    "correct": "Se",
+    "easy_text": "Sc",
+    "tess_text": "Se",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:03:52.342927"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0137.png",
+    "bbox": [
+      1374,
+      2289,
+      1467,
+      2316
+    ],
+    "correct": "tserwe",
+    "easy_text": "tserwe",
+    "tess_text": "tserwe",
+    "ocr_text": "tserwe",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:54.385326"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0138.png",
+    "bbox": [
+      1481,
+      2289,
+      1518,
+      2314
+    ],
+    "correct": "ke",
+    "easy_text": "ke",
+    "tess_text": "ke",
+    "ocr_text": "ke",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:56.366300"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0139.png",
+    "bbox": [
+      1531,
+      2286,
+      1618,
+      2317
+    ],
+    "correct": "Harsh",
+    "easy_text": "Harsh",
+    "tess_text": "Harsh",
+    "ocr_text": "Harsh",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:57.959892"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0140.png",
+    "bbox": [
+      1632,
+      2285,
+      1745,
+      2314
+    ],
+    "correct": "Ramole-",
+    "easy_text": "Ramole-",
+    "tess_text": "Ramole-",
+    "ocr_text": "Ramole-",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:03:59.615458"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0141.png",
+    "bbox": [
+      198,
+      2312,
+      245,
+      2338
+    ],
+    "correct": "the",
+    "easy_text": "tbe",
+    "tess_text": "the",
+    "ocr_text": "the",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:04:01.848886"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0142.png",
+    "bbox": [
+      259,
+      2310,
+      376,
+      2340
+    ],
+    "correct": "National",
+    "easy_text": "National",
+    "tess_text": "National",
+    "ocr_text": "National",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:04:04.167115"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0143.png",
+    "bbox": [
+      390,
+      2310,
+      564,
+      2342
+    ],
+    "correct": "Development",
+    "easy_text": "Development",
+    "tess_text": "Development",
+    "ocr_text": "Development",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:04:07.225828"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0144.png",
+    "bbox": [
+      577,
+      2310,
+      658,
+      2340
+    ],
+    "correct": "Bank,",
+    "easy_text": "Bank,",
+    "tess_text": "Bank,",
+    "ocr_text": "Bank,",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:04:08.991092"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0145.png",
+    "bbox": [
+      671,
+      2310,
+      783,
+      2338
+    ],
+    "correct": "Lobatsi.",
+    "easy_text": "Lobatsi.",
+    "tess_text": "Lobatsi.",
+    "ocr_text": "Lobatsi.",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:04:10.991014"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0146.png",
+    "bbox": [
+      1244,
+      2314,
+      1291,
+      2340
+    ],
+    "correct": "fhe",
+    "easy_text": "fhe",
+    "tess_text": "fhe",
+    "ocr_text": "fhe",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:04:12.616772"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0147.png",
+    "bbox": [
+      1301,
+      2316,
+      1348,
+      2340
+    ],
+    "correct": "mo",
+    "easy_text": "mo",
+    "tess_text": "mo",
+    "ocr_text": "mo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:04:14.631137"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0148.png",
+    "bbox": [
+      1358,
+      2312,
+      1471,
+      2340
+    ],
+    "correct": "Lobatsi.",
+    "easy_text": "Lobatsi.",
+    "tess_text": "Lobatsi.",
+    "ocr_text": "Lobatsi.",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:04:16.677814"
+  },
+  {
+    "image": "file 3.jpg",
+    "crop": "file 3_r0149.png",
+    "bbox": [
+      1000,
+      680,
+      1069,
+      736
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "ya",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:04:18.848647"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0000.png",
+    "bbox": [
+      863,
+      61,
+      1126,
+      134
+    ],
+    "correct": "KUTLWANO",
+    "easy_text": "KUTLWANO",
+    "tess_text": "",
+    "ocr_text": "KUTLWANO",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:05:11.038334"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0001.png",
+    "bbox": [
+      1763,
+      53,
+      1800,
+      97
+    ],
+    "correct": "19",
+    "easy_text": "15",
+    "tess_text": "at",
+    "ocr_text": "1",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:06:13.280215"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0002.png",
+    "bbox": [
+      183,
+      141,
+      233,
+      181
+    ],
+    "correct": "24",
+    "easy_text": "24",
+    "tess_text": "24",
+    "ocr_text": "24",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:06:15.910377"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0003.png",
+    "bbox": [
+      187,
+      227,
+      297,
+      299
+    ],
+    "correct": "Go",
+    "easy_text": "Go",
+    "tess_text": "GO",
+    "ocr_text": "GO",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:06:18.910658"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0004.png",
+    "bbox": [
+      325,
+      215,
+      542,
+      292
+    ],
+    "correct": "IPOPA",
+    "easy_text": "IPOPA",
+    "tess_text": "IPOPA",
+    "ocr_text": "IPOPA",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:06:22.614942"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0005.png",
+    "bbox": [
+      579,
+      202,
+      698,
+      275
+    ],
+    "correct": "MO",
+    "easy_text": "MO",
+    "tess_text": "MO",
+    "ocr_text": "MO",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:06:24.801294"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0006.png",
+    "bbox": [
+      724,
+      148,
+      1201,
+      269
+    ],
+    "correct": "MALWAPENG",
+    "easy_text": "MALWAPENG",
+    "tess_text": "‘MALWAPENG",
+    "ocr_text": "MAL WAPENG",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:06:59.569294"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0007.png",
+    "bbox": [
+      245,
+      293,
+      947,
+      451
+    ],
+    "correct": "Go Tlhokega",
+    "easy_text": "Go Tlhokega",
+    "tess_text": "Go Tlhokega",
+    "ocr_text": "Go Tlhokega",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:07:02.661466"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0008.png",
+    "bbox": [
+      983,
+      290,
+      1160,
+      403
+    ],
+    "correct": "mo",
+    "easy_text": "mo",
+    "tess_text": "mo",
+    "ocr_text": "mo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:07:16.118654"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0009.png",
+    "bbox": [
+      1198,
+      232,
+      1795,
+      405
+    ],
+    "correct": "Sechabeng",
+    "easy_text": "Sechabeng",
+    "tess_text": "Sechabeng",
+    "ocr_text": "Sechabeng",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:07:20.032925"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0010.png",
+    "bbox": [
+      328,
+      451,
+      598,
+      566
+    ],
+    "correct": "Se se",
+    "easy_text": "Se se",
+    "tess_text": "se Se",
+    "ocr_text": "se se",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:07:22.239379"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0011.png",
+    "bbox": [
+      609,
+      377,
+      1701,
+      561
+    ],
+    "correct": "Simololang Boipuso",
+    "easy_text": "Simololang Boipuso",
+    "tess_text": "Simololang Boipuso",
+    "ocr_text": "Simololang Boipuso",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:07:26.130207"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0012.png",
+    "bbox": [
+      736,
+      537,
+      1356,
+      635
+    ],
+    "correct": "ba sechaba go tlhabolola",
+    "easy_text": "ba sechaba g0   tlhabolola",
+    "tess_text": "ba sechaba go tlhabolola",
+    "ocr_text": "ba sechaba go tlhabolola",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:07:29.956804"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0013.png",
+    "bbox": [
+      1368,
+      542,
+      1530,
+      597
+    ],
+    "correct": "seemo",
+    "easy_text": "seemo",
+    "tess_text": "seemo",
+    "ocr_text": "seemo",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:07:32.080530"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0014.png",
+    "bbox": [
+      1553,
+      548,
+      1616,
+      590
+    ],
+    "correct": "sa",
+    "easy_text": "sa",
+    "tess_text": "sa",
+    "ocr_text": "sa",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:07:34.023479"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0015.png",
+    "bbox": [
+      1638,
+      538,
+      1800,
+      603
+    ],
+    "correct": "matshe",
+    "easy_text": "matshe",
+    "tess_text": "Iatshe",
+    "ocr_text": "matshe",
+    "auto": true,
+    "reason": "majority_2_of_3",
+    "timestamp": "2026-06-08T08:07:36.032369"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0016.png",
+    "bbox": [
+      512,
+      578,
+      737,
+      652
+    ],
+    "correct": "ja basadi",
+    "easy_text": "ja basadi",
+    "tess_text": "ja basadi",
+    "ocr_text": "ja basadi",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:07:38.391965"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0017.png",
+    "bbox": [
+      759,
+      588,
+      1456,
+      684
+    ],
+    "correct": "ditiro tsa diatla, go rutana",
+    "easy_text": "difiero tsa diatla; go rutana",
+    "tess_text": "",
+    "ocr_text": "ditiro tsa diatla, go rutana",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:08:17.436439"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0018.png",
+    "bbox": [
+      1466,
+      583,
+      1800,
+      657
+    ],
+    "correct": "go godisa ba",
+    "easy_text": "go   godisa bar",
+    "tess_text": "go godisa ba",
+    "ocr_text": "go godisa bai",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:08:54.549940"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0019.png",
+    "bbox": [
+      260,
+      646,
+      513,
+      700
+    ],
+    "correct": "a malwapa",
+    "easy_text": "a malwapa",
+    "tess_text": "a malwapa",
+    "ocr_text": "a malwapa",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:08:59.048473"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0020.png",
+    "bbox": [
+      521,
+      632,
+      758,
+      693
+    ],
+    "correct": "a bone ka",
+    "easy_text": "a bone ka",
+    "tess_text": "a bone ka",
+    "ocr_text": "a bone ka",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:09:02.802209"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0021.png",
+    "bbox": [
+      1141,
+      641,
+      1503,
+      717
+    ],
+    "correct": "ka   mekgatlho",
+    "easy_text": "ka   mekgatlho",
+    "tess_text": "",
+    "ocr_text": "ka mekgatlho",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:09:05.477220"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0022.png",
+    "bbox": [
+      1525,
+      658,
+      1550,
+      692
+    ],
+    "correct": "e",
+    "easy_text": "e",
+    "tess_text": "p",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:09:37.117886"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0023.png",
+    "bbox": [
+      1581,
+      658,
+      1610,
+      694
+    ],
+    "correct": "e",
+    "easy_text": "e",
+    "tess_text": "e",
+    "ocr_text": "e",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:09:39.047727"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0024.png",
+    "bbox": [
+      175,
+      666,
+      1127,
+      757
+    ],
+    "correct": "ka dijo tse di otlang mebele, le go ipopa\nЛАмо",
+    "easy_text": "ka dijo tse di otlang mebele, le g9 ipopa",
+    "tess_text": "",
+    "ocr_text": "ka dijo tse di otlang mebele, le go ipopa\nЛАмо",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:10:14.287604"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0025.png",
+    "bbox": [
+      1145,
+      704,
+      1263,
+      771
+    ],
+    "correct": "(40)",
+    "easy_text": "(40)",
+    "tess_text": "(40)",
+    "ocr_text": "(40)",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:10:17.455811"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0026.png",
+    "bbox": [
+      1274,
+      695,
+      1563,
+      755
+    ],
+    "correct": "mo Lobatsi",
+    "easy_text": "mo Lobatsi",
+    "tess_text": "mo Lobatsi",
+    "ocr_text": "mo Lobatsi",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:10:20.926566"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0027.png",
+    "bbox": [
+      1560,
+      629,
+      1800,
+      767
+    ],
+    "correct": "e farologana",
+    "easy_text": "Corarouog",
+    "tess_text": "",
+    "ocr_text": "e tarolog\nCommuni",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:10:59.583647"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0028.png",
+    "bbox": [
+      174,
+      709,
+      1144,
+      809
+    ],
+    "correct": "nyeng bo builwe ke Mrs. Esther Mosinyi\nmatichar",
+    "easy_text": "ngengobosbuilwe ke Mrs, Esther Mosinyi",
+    "tess_text": "6 uilwe K “Mrs. Est her Mosinyi",
+    "ocr_text": "nyeng bo builwe ke Mrs. Esther Mosinyi\nmatichar",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:11:44.947048"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0029.png",
+    "bbox": [
+      1215,
+      771,
+      1253,
+      810
+    ],
+    "correct": "a",
+    "easy_text": "a",
+    "tess_text": "a",
+    "ocr_text": "a",
+    "auto": true,
+    "reason": "majority_3_of_3",
+    "timestamp": "2026-06-08T08:11:47.410303"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0030.png",
+    "bbox": [
+      1277,
+      748,
+      1419,
+      811
+    ],
+    "correct": "TTC ,",
+    "easy_text": "TTC ,",
+    "tess_text": "",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "only_EasyOCR",
+    "timestamp": "2026-06-08T08:11:50.594147"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0031.png",
+    "bbox": [
+      1443,
+      749,
+      1560,
+      801
+    ],
+    "correct": "Mrs.",
+    "easy_text": "Mrs.",
+    "tess_text": "Mrs.",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:11:53.416462"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0032.png",
+    "bbox": [
+      1591,
+      743,
+      1794,
+      817
+    ],
+    "correct": "Mosinyi",
+    "easy_text": "Mosinyi",
+    "tess_text": "",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "only_EasyOCR",
+    "timestamp": "2026-06-08T08:11:56.981820"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0033.png",
+    "bbox": [
+      178,
+      793,
+      339,
+      847
+    ],
+    "correct": "Centre",
+    "easy_text": "Centre",
+    "tess_text": "Centre",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:11:59.932326"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0034.png",
+    "bbox": [
+      350,
+      787,
+      629,
+      843
+    ],
+    "correct": "mo bofseng.",
+    "easy_text": "mo bofseng.",
+    "tess_text": "mo bofseng.",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:12:04.420636"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0035.png",
+    "bbox": [
+      644,
+      759,
+      1192,
+      838
+    ],
+    "correct": "Mongwe wa matichara",
+    "easy_text": "Mongwe wa matichara",
+    "tess_text": "",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "only_EasyOCR",
+    "timestamp": "2026-06-08T08:12:09.507699"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0036.png",
+    "bbox": [
+      1323,
+      792,
+      1800,
+      867
+    ],
+    "correct": "(house crafts) lob",
+    "easy_text": "(House Crafts) iob",
+    "tess_text": "( He ouse C rafts) lob",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:13:19.459259"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0037.png",
+    "bbox": [
+      171,
+      813,
+      1315,
+      900
+    ],
+    "correct": "tswa thutong ya basadi go ipopa mo malwapeng",
+    "easy_text": "tswa thutong ya basadi go ipopa mo malwapeng",
+    "tess_text": "tena thutong ya ‘basadi go ipopa mo malwapeng",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:13:58.747692"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0038.png",
+    "bbox": [
+      178,
+      873,
+      847,
+      951
+    ],
+    "correct": "ka lwa ngwaga kwa London.",
+    "easy_text": "ka lwa ngwaga kwa London:",
+    "tess_text": "ka lwa ngwaga kwa London.",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:14:42.697160"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0039.png",
+    "bbox": [
+      1072,
+      940,
+      1209,
+      989
+    ],
+    "correct": "Basadi",
+    "easy_text": "Basadi",
+    "tess_text": "Basadi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:14:44.243652"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0040.png",
+    "bbox": [
+      1234,
+      940,
+      1284,
+      980
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:14:45.707644"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0041.png",
+    "bbox": [
+      1305,
+      932,
+      1458,
+      976
+    ],
+    "correct": "Lobatsi",
+    "easy_text": "Lobatsi",
+    "tess_text": "Lobatsi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:14:47.284957"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0042.png",
+    "bbox": [
+      1486,
+      932,
+      1538,
+      972
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:14:48.778907"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0043.png",
+    "bbox": [
+      1562,
+      929,
+      1768,
+      979
+    ],
+    "correct": "Mokgatlho",
+    "easy_text": "Mokgatlho",
+    "tess_text": "Mokgatlho",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:14:50.653413"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0044.png",
+    "bbox": [
+      1031,
+      983,
+      1167,
+      1034
+    ],
+    "correct": "YWCA",
+    "easy_text": "YWCA",
+    "tess_text": "YWCA",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:14:52.819598"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0045.png",
+    "bbox": [
+      1184,
+      987,
+      1234,
+      1026
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:14:54.194253"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0046.png",
+    "bbox": [
+      1240,
+      969,
+      1440,
+      1037
+    ],
+    "correct": "gompieno",
+    "easy_text": "gompieno",
+    "tess_text": "",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "only_EasyOCR",
+    "timestamp": "2026-06-08T08:14:55.696966"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0047.png",
+    "bbox": [
+      1454,
+      984,
+      1475,
+      1014
+    ],
+    "correct": "e",
+    "easy_text": "e",
+    "tess_text": "ra",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:15:14.264074"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0048.png",
+    "bbox": [
+      1494,
+      978,
+      1548,
+      1016
+    ],
+    "correct": "ka",
+    "easy_text": "ka",
+    "tess_text": "ka",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:15:16.361696"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0049.png",
+    "bbox": [
+      1563,
+      976,
+      1691,
+      1026
+    ],
+    "correct": "nnang",
+    "easy_text": "nnang",
+    "tess_text": "nnang",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:15:18.887858"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0050.png",
+    "bbox": [
+      1702,
+      982,
+      1800,
+      1024
+    ],
+    "correct": "ngwa",
+    "easy_text": "ngwa",
+    "tess_text": "ngwa:",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:15:24.874096"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0051.png",
+    "bbox": [
+      1036,
+      1040,
+      1092,
+      1073
+    ],
+    "correct": "wa",
+    "easy_text": "wa",
+    "tess_text": "wa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:15:26.227910"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0052.png",
+    "bbox": [
+      1112,
+      1033,
+      1242,
+      1072
+    ],
+    "correct": "boraro",
+    "easy_text": "boraro",
+    "tess_text": "boraro",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:15:28.611930"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0053.png",
+    "bbox": [
+      1266,
+      1029,
+      1316,
+      1066
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:15:30.893890"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0054.png",
+    "bbox": [
+      1333,
+      1017,
+      1485,
+      1065
+    ],
+    "correct": "itherile",
+    "easy_text": "itherile",
+    "tess_text": "‘itherile",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:16:10.494982"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0055.png",
+    "bbox": [
+      1496,
+      1024,
+      1553,
+      1066
+    ],
+    "correct": "go",
+    "easy_text": "g0",
+    "tess_text": "go",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:16:15.146250"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0056.png",
+    "bbox": [
+      1569,
+      1019,
+      1688,
+      1062
+    ],
+    "correct": "itsosa",
+    "easy_text": "itsosa",
+    "tess_text": "itsosa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:16:16.780385"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0057.png",
+    "bbox": [
+      1704,
+      1026,
+      1765,
+      1062
+    ],
+    "correct": "mo",
+    "easy_text": "mo",
+    "tess_text": "mo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:16:18.202631"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0058.png",
+    "bbox": [
+      1026,
+      1059,
+      1509,
+      1121
+    ],
+    "correct": "tshelong ja tswelelopele",
+    "easy_text": "tshelong ja tswelelopele",
+    "tess_text": "tshelong ja tswelelopele",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:16:20.093962"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0059.png",
+    "bbox": [
+      1521,
+      1066,
+      1578,
+      1104
+    ],
+    "correct": "ka",
+    "easy_text": "ka",
+    "tess_text": "ka",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:16:21.458412"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0060.png",
+    "bbox": [
+      1591,
+      1066,
+      1647,
+      1110
+    ],
+    "correct": "go",
+    "easy_text": "go",
+    "tess_text": "p49)",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:16:37.609057"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0061.png",
+    "bbox": [
+      1660,
+      1062,
+      1779,
+      1106
+    ],
+    "correct": "itirela",
+    "easy_text": "itirela",
+    "tess_text": "itirela",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:16:39.079922"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0062.png",
+    "bbox": [
+      1028,
+      1105,
+      1399,
+      1162
+    ],
+    "correct": "diatla   (Iketleetso) ,",
+    "easy_text": "diatla   (Iketleetso) ,",
+    "tess_text": "diatla (Iketleetso )",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:17:06.762156"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0063.png",
+    "bbox": [
+      1421,
+      1110,
+      1473,
+      1150
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:08.391453"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0064.png",
+    "bbox": [
+      1490,
+      1112,
+      1542,
+      1148
+    ],
+    "correct": "ne",
+    "easy_text": "ne",
+    "tess_text": "ne",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:10.626321"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0065.png",
+    "bbox": [
+      1559,
+      1108,
+      1611,
+      1148
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:11.902774"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0066.png",
+    "bbox": [
+      1626,
+      1108,
+      1781,
+      1150
+    ],
+    "correct": "rerisana",
+    "easy_text": "rerisana",
+    "tess_text": "rerisana",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:14.278197"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0067.png",
+    "bbox": [
+      1033,
+      1163,
+      1114,
+      1202
+    ],
+    "correct": "dira",
+    "easy_text": "dira",
+    "tess_text": "dira",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:15.670828"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0068.png",
+    "bbox": [
+      1128,
+      1156,
+      1388,
+      1205
+    ],
+    "correct": "moletlonyana",
+    "easy_text": "moletlonyana",
+    "tess_text": "moletlonyana",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:18.271546"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0069.png",
+    "bbox": [
+      1403,
+      1152,
+      1503,
+      1203
+    ],
+    "correct": "gore",
+    "easy_text": "gore",
+    "tess_text": "gore",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:19.930534"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0070.png",
+    "bbox": [
+      1517,
+      1148,
+      1647,
+      1192
+    ],
+    "correct": "basadi",
+    "easy_text": "basadi",
+    "tess_text": "basadi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:22.733177"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0071.png",
+    "bbox": [
+      1668,
+      1154,
+      1718,
+      1192
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:24.134662"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0072.png",
+    "bbox": [
+      1736,
+      1162,
+      1800,
+      1193
+    ],
+    "correct": "mot",
+    "easy_text": "mot",
+    "tess_text": "mot",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:25.644716"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0073.png",
+    "bbox": [
+      1034,
+      1214,
+      1090,
+      1245
+    ],
+    "correct": "wa",
+    "easy_text": "wa",
+    "tess_text": "wa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:27.346328"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0074.png",
+    "bbox": [
+      1101,
+      1196,
+      1241,
+      1251
+    ],
+    "correct": "Peleng",
+    "easy_text": "Peleng",
+    "tess_text": "Peleng",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:28.913047"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0075.png",
+    "bbox": [
+      1251,
+      1201,
+      1293,
+      1240
+    ],
+    "correct": "le",
+    "easy_text": "le",
+    "tess_text": "le",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:30.227283"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0076.png",
+    "bbox": [
+      1308,
+      1196,
+      1517,
+      1238
+    ],
+    "correct": "New Look",
+    "easy_text": "New Look",
+    "tess_text": "New Look",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:31.955397"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0077.png",
+    "bbox": [
+      1532,
+      1194,
+      1655,
+      1236
+    ],
+    "correct": "ba tle",
+    "easy_text": "ba tle",
+    "tess_text": "ba tle",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:36.723087"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0078.png",
+    "bbox": [
+      1667,
+      1195,
+      1800,
+      1245
+    ],
+    "correct": "ba kgo",
+    "easy_text": "ba kgo",
+    "tess_text": "ba kgo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:39.102013"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0079.png",
+    "bbox": [
+      1031,
+      1255,
+      1085,
+      1295
+    ],
+    "correct": "go",
+    "easy_text": "g0",
+    "tess_text": "go",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:17:45.612486"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0080.png",
+    "bbox": [
+      1102,
+      1247,
+      1238,
+      1286
+    ],
+    "correct": "abelwa",
+    "easy_text": "abelwa",
+    "tess_text": "abelwa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:46.916808"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0081.png",
+    "bbox": [
+      1253,
+      1247,
+      1305,
+      1284
+    ],
+    "correct": "ke",
+    "easy_text": "ke",
+    "tess_text": "ke",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:48.390903"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0082.png",
+    "bbox": [
+      1326,
+      1243,
+      1416,
+      1282
+    ],
+    "correct": "Mrs.",
+    "easy_text": "Mrs.",
+    "tess_text": "Mrs.",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:49.763757"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0083.png",
+    "bbox": [
+      1434,
+      1237,
+      1596,
+      1285
+    ],
+    "correct": "Mosinyi",
+    "easy_text": "Mosinyi",
+    "tess_text": "Mosinyi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:52.312671"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0084.png",
+    "bbox": [
+      1614,
+      1236,
+      1718,
+      1280
+    ],
+    "correct": "leseli",
+    "easy_text": "leseli",
+    "tess_text": "leseli",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:55.331195"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0085.png",
+    "bbox": [
+      1735,
+      1243,
+      1775,
+      1280
+    ],
+    "correct": "le",
+    "easy_text": "le",
+    "tess_text": "le",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:56.707004"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0086.png",
+    "bbox": [
+      1027,
+      1286,
+      1310,
+      1339
+    ],
+    "correct": "thulaganyo ya",
+    "easy_text": "thulaganyo ya",
+    "tess_text": "thulaganyo ya",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:17:58.377749"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0087.png",
+    "bbox": [
+      1326,
+      1284,
+      1540,
+      1326
+    ],
+    "correct": "Goromente",
+    "easy_text": "Goromente",
+    "tess_text": "Goromente",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:00.021839"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0088.png",
+    "bbox": [
+      1552,
+      1292,
+      1583,
+      1323
+    ],
+    "correct": "a",
+    "easy_text": "a",
+    "tess_text": "a",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:01.648190"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0089.png",
+    "bbox": [
+      1591,
+      1283,
+      1737,
+      1332
+    ],
+    "correct": "tswang",
+    "easy_text": "tswang",
+    "tess_text": "tswang",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:03.137549"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0090.png",
+    "bbox": [
+      1746,
+      1293,
+      1796,
+      1330
+    ],
+    "correct": "go",
+    "easy_text": "g0",
+    "tess_text": "go",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:18:36.920817"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0091.png",
+    "bbox": [
+      1030,
+      1332,
+      1159,
+      1380
+    ],
+    "correct": "bapala",
+    "easy_text": "bapala",
+    "tess_text": "bapala",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:39.383256"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0092.png",
+    "bbox": [
+      1170,
+      1329,
+      1429,
+      1378
+    ],
+    "correct": "kwa Europa.",
+    "easy_text": "kwa Europa:",
+    "tess_text": "kwa Europa.",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:18:48.688630"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0093.png",
+    "bbox": [
+      1253,
+      1421,
+      1324,
+      1462
+    ],
+    "correct": "KA",
+    "easy_text": "KA",
+    "tess_text": "KA",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:50.134716"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0094.png",
+    "bbox": [
+      1337,
+      1419,
+      1622,
+      1462
+    ],
+    "correct": "KGATLHEGO",
+    "easy_text": "KGATLHEGO",
+    "tess_text": "KGATLHEGO",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:52.609044"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0095.png",
+    "bbox": [
+      1079,
+      1519,
+      1167,
+      1559
+    ],
+    "correct": "Palo",
+    "easy_text": "Palo",
+    "tess_text": "Palo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:54.072982"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0096.png",
+    "bbox": [
+      1180,
+      1524,
+      1234,
+      1563
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:55.365359"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0097.png",
+    "bbox": [
+      1249,
+      1517,
+      1374,
+      1557
+    ],
+    "correct": "basadi",
+    "easy_text": "basadi",
+    "tess_text": "basadi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:56.881068"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0098.png",
+    "bbox": [
+      1457,
+      1510,
+      1699,
+      1567
+    ],
+    "correct": "bontsinyana",
+    "easy_text": "bontsinyana",
+    "tess_text": "bontsinyana",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:18:58.663825"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0099.png",
+    "bbox": [
+      1708,
+      1515,
+      1786,
+      1557
+    ],
+    "correct": "e le",
+    "easy_text": "e le",
+    "tess_text": "e le",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:19:00.673138"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0100.png",
+    "bbox": [
+      1029,
+      1556,
+      1237,
+      1608
+    ],
+    "correct": "Mokgatlho",
+    "easy_text": "Mokgatlho",
+    "tess_text": "Mokgatlho",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:19:02.160435"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0101.png",
+    "bbox": [
+      1254,
+      1569,
+      1308,
+      1600
+    ],
+    "correct": "wa",
+    "easy_text": "wa",
+    "tess_text": "wa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:19:03.907767"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0102.png",
+    "bbox": [
+      1326,
+      1559,
+      1404,
+      1599
+    ],
+    "correct": "\"Y\"",
+    "easy_text": "\"y'",
+    "tess_text": "CE",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:20:15.830890"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0103.png",
+    "bbox": [
+      1438,
+      1559,
+      1593,
+      1601
+    ],
+    "correct": "bana le",
+    "easy_text": "bana le",
+    "tess_text": "bana le",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:20:17.182812"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0104.png",
+    "bbox": [
+      1608,
+      1561,
+      1725,
+      1601
+    ],
+    "correct": "banna",
+    "easy_text": "banna",
+    "tess_text": "banna",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:20:19.023384"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0105.png",
+    "bbox": [
+      1740,
+      1561,
+      1786,
+      1601
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:20:22.682072"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0106.png",
+    "bbox": [
+      1026,
+      1603,
+      1108,
+      1641
+    ],
+    "correct": "fete",
+    "easy_text": "fete",
+    "tess_text": "fete",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:20:24.012969"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0107.png",
+    "bbox": [
+      1125,
+      1603,
+      1186,
+      1645
+    ],
+    "correct": "10,",
+    "easy_text": "10,",
+    "tess_text": "0),",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:20:55.211582"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0108.png",
+    "bbox": [
+      1209,
+      1603,
+      1259,
+      1643
+    ],
+    "correct": "ba",
+    "easy_text": "ba",
+    "tess_text": "ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:20:56.852073"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0109.png",
+    "bbox": [
+      1282,
+      1603,
+      1439,
+      1643
+    ],
+    "correct": "reeditse",
+    "easy_text": "reeditse",
+    "tess_text": "reeditse",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:21:00.155359"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0110.png",
+    "bbox": [
+      1461,
+      1605,
+      1515,
+      1643
+    ],
+    "correct": "ka",
+    "easy_text": "ka",
+    "tess_text": "ka",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:21:01.488865"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0111.png",
+    "bbox": [
+      1535,
+      1600,
+      1742,
+      1650
+    ],
+    "correct": "kgatlhego,",
+    "easy_text": "kgatlhego,",
+    "tess_text": "kgatlhego,",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:21:04.229902"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0112.png",
+    "bbox": [
+      1756,
+      1603,
+      1800,
+      1641
+    ],
+    "correct": "M",
+    "easy_text": "ML",
+    "tess_text": "M",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:21:25.548736"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0113.png",
+    "bbox": [
+      1025,
+      1642,
+      1180,
+      1692
+    ],
+    "correct": "Mosinyi",
+    "easy_text": "Mosinyi",
+    "tess_text": "Mosinyi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:21:28.214783"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0114.png",
+    "bbox": [
+      1197,
+      1653,
+      1224,
+      1682
+    ],
+    "correct": "a",
+    "easy_text": "a",
+    "tess_text": "a",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:21:29.573962"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0115.png",
+    "bbox": [
+      1244,
+      1653,
+      1304,
+      1684
+    ],
+    "correct": "re:",
+    "easy_text": "re :",
+    "tess_text": "re:",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:21:53.787653"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0116.png",
+    "bbox": [
+      1322,
+      1645,
+      1404,
+      1685
+    ],
+    "correct": "\"Ke",
+    "easy_text": "\"Ke",
+    "tess_text": "“Ke",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:22:20.919803"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0117.png",
+    "bbox": [
+      1421,
+      1645,
+      1538,
+      1687
+    ],
+    "correct": "eletsa",
+    "easy_text": "eletsa",
+    "tess_text": "eletsa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:22.394904"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0118.png",
+    "bbox": [
+      1553,
+      1645,
+      1645,
+      1687
+    ],
+    "correct": "halo",
+    "easy_text": "halo",
+    "tess_text": "halo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:23.890305"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0119.png",
+    "bbox": [
+      1661,
+      1655,
+      1686,
+      1684
+    ],
+    "correct": "e",
+    "easy_text": "e",
+    "tess_text": "e",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:25.210345"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0120.png",
+    "bbox": [
+      1706,
+      1647,
+      1798,
+      1687
+    ],
+    "correct": "kabo",
+    "easy_text": "kabo",
+    "tess_text": "kabo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:26.558928"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0121.png",
+    "bbox": [
+      1029,
+      1687,
+      1137,
+      1727
+    ],
+    "correct": "tletse",
+    "easy_text": "tletse",
+    "tess_text": "tletse",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:28.283162"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0122.png",
+    "bbox": [
+      1150,
+      1689,
+      1276,
+      1729
+    ],
+    "correct": "basadi",
+    "easy_text": "basadi",
+    "tess_text": "basadi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:31.562441"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0123.png",
+    "bbox": [
+      1289,
+      1687,
+      1465,
+      1731
+    ],
+    "correct": "le banna",
+    "easy_text": "le banna",
+    "tess_text": "le banna",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:33.128827"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0124.png",
+    "bbox": [
+      1479,
+      1683,
+      1782,
+      1740
+    ],
+    "correct": "ba  Peleng  gore",
+    "easy_text": "ba  Peleng  gore",
+    "tess_text": "ba Peleng gore",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:34.847303"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0125.png",
+    "bbox": [
+      1029,
+      1729,
+      1316,
+      1771
+    ],
+    "correct": "ba abele lesedi",
+    "easy_text": "ba abele lesedi",
+    "tess_text": "ba abele lesedi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:38.889045"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0126.png",
+    "bbox": [
+      1329,
+      1733,
+      1370,
+      1773
+    ],
+    "correct": "le",
+    "easy_text": "le",
+    "tess_text": "le",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:40.252803"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0127.png",
+    "bbox": [
+      1382,
+      1729,
+      1800,
+      1783
+    ],
+    "correct": "ke tswang go le bapa",
+    "easy_text": "ke tswang go le bapa",
+    "tess_text": "ke tswang go le bapa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:22:42.577594"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0128.png",
+    "bbox": [
+      1027,
+      1768,
+      1326,
+      1823
+    ],
+    "correct": "kwa   sechabeng",
+    "easy_text": "kwa   sechabeng",
+    "tess_text": "kwa ssechabeng",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:23:12.316117"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0129.png",
+    "bbox": [
+      1340,
+      1785,
+      1386,
+      1816
+    ],
+    "correct": "sa",
+    "easy_text": "sa",
+    "tess_text": "sa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:23:14.213633"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0130.png",
+    "bbox": [
+      1404,
+      1776,
+      1626,
+      1819
+    ],
+    "correct": "Maesimane.",
+    "easy_text": "Maesimane",
+    "tess_text": "Maesimane.",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:23:40.690853"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0131.png",
+    "bbox": [
+      1649,
+      1777,
+      1708,
+      1817
+    ],
+    "correct": "Ke",
+    "easy_text": "Ke",
+    "tess_text": "Ke",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:23:42.925937"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0132.png",
+    "bbox": [
+      1721,
+      1777,
+      1800,
+      1817
+    ],
+    "correct": "lebo",
+    "easy_text": "lebo",
+    "tess_text": "lebo;",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:23:51.024353"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0133.png",
+    "bbox": [
+      1025,
+      1812,
+      1128,
+      1860
+    ],
+    "correct": "Puso",
+    "easy_text": "Puso",
+    "tess_text": "Puso",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:23:53.136094"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0134.png",
+    "bbox": [
+      1152,
+      1824,
+      1207,
+      1861
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:23:55.105609"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0135.png",
+    "bbox": [
+      1238,
+      1815,
+      1435,
+      1865
+    ],
+    "correct": "Botswana",
+    "easy_text": "Botswana",
+    "tess_text": "Botswana",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:23:57.012830"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0136.png",
+    "bbox": [
+      1467,
+      1826,
+      1523,
+      1867
+    ],
+    "correct": "go",
+    "easy_text": "g0",
+    "tess_text": "go",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:24:36.926696"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0137.png",
+    "bbox": [
+      1552,
+      1816,
+      1800,
+      1871
+    ],
+    "correct": "nthulaganyet",
+    "easy_text": "nthulaganyet",
+    "tess_text": "nthulaganyet",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:39.007780"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0138.png",
+    "bbox": [
+      1025,
+      1854,
+      1215,
+      1902
+    ],
+    "correct": "tshiamelo",
+    "easy_text": "tshiamelo",
+    "tess_text": "tshiamelo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:40.581158"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0139.png",
+    "bbox": [
+      1228,
+      1868,
+      1282,
+      1905
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:42.168349"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0140.png",
+    "bbox": [
+      1297,
+      1859,
+      1412,
+      1907
+    ],
+    "correct": "loeto,",
+    "easy_text": "loeto,",
+    "tess_text": "loeto,",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:43.558330"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0141.png",
+    "bbox": [
+      1425,
+      1863,
+      1469,
+      1903
+    ],
+    "correct": "le",
+    "easy_text": "le",
+    "tess_text": "le",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:45.077640"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0142.png",
+    "bbox": [
+      1489,
+      1871,
+      1619,
+      1904
+    ],
+    "correct": "monna",
+    "easy_text": "monna",
+    "tess_text": "monna",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:47.763982"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0143.png",
+    "bbox": [
+      1642,
+      1873,
+      1701,
+      1904
+    ],
+    "correct": "wa",
+    "easy_text": "wa",
+    "tess_text": "wa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:49.248085"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0144.png",
+    "bbox": [
+      1720,
+      1871,
+      1776,
+      1902
+    ],
+    "correct": "me",
+    "easy_text": "me",
+    "tess_text": "me",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:50.746856"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0145.png",
+    "bbox": [
+      1028,
+      1898,
+      1193,
+      1943
+    ],
+    "correct": "nthebola",
+    "easy_text": "nthebola",
+    "tess_text": "nthebola",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:24:52.349121"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0146.png",
+    "bbox": [
+      1207,
+      1910,
+      1261,
+      1949
+    ],
+    "correct": "go",
+    "easy_text": "g0",
+    "tess_text": "go",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:25:30.454346"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0147.png",
+    "bbox": [
+      1275,
+      1905,
+      1589,
+      1955
+    ],
+    "correct": "yo tsaya thuto",
+    "easy_text": "yo tsaya thuto",
+    "tess_text": "yo tsaya thuto",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:25:32.609649"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0148.png",
+    "bbox": [
+      1602,
+      1906,
+      1800,
+      1956
+    ],
+    "correct": "ya go ipo",
+    "easy_text": "ya go  ipop",
+    "tess_text": "ya go ipo",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:28:35.502608"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0149.png",
+    "bbox": [
+      1029,
+      1939,
+      1202,
+      1987
+    ],
+    "correct": "malebela.",
+    "easy_text": "malebela.",
+    "tess_text": "malebela.",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:28:37.140553"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0150.png",
+    "bbox": [
+      1228,
+      1943,
+      1351,
+      1991
+    ],
+    "correct": "Thuto",
+    "easy_text": "Thuto",
+    "tess_text": "Thuto",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:28:38.682235"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0151.png",
+    "bbox": [
+      1368,
+      1958,
+      1423,
+      1995
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:28:40.312493"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0152.png",
+    "bbox": [
+      1440,
+      1948,
+      1588,
+      1996
+    ],
+    "correct": "mofuta",
+    "easy_text": "mofuta",
+    "tess_text": "mofuta",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:28:41.770744"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0153.png",
+    "bbox": [
+      1611,
+      1959,
+      1636,
+      1988
+    ],
+    "correct": "O",
+    "easy_text": "0",
+    "tess_text": "O",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:28:57.170838"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0154.png",
+    "bbox": [
+      1662,
+      1954,
+      1714,
+      1991
+    ],
+    "correct": "ke",
+    "easy_text": "ke",
+    "tess_text": "ke",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:28:58.463426"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0155.png",
+    "bbox": [
+      1733,
+      1952,
+      1800,
+      1991
+    ],
+    "correct": "lese",
+    "easy_text": "lese",
+    "tess_text": "lese",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:28:59.796897"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0156.png",
+    "bbox": [
+      1026,
+      1985,
+      1068,
+      2025
+    ],
+    "correct": "la",
+    "easy_text": "la",
+    "tess_text": "la",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:01.475071"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0157.png",
+    "bbox": [
+      1092,
+      1984,
+      1351,
+      2034
+    ],
+    "correct": "boammaaruri",
+    "easy_text": "boammaaruri",
+    "tess_text": "boammaaruri",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:03.622011"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0158.png",
+    "bbox": [
+      1378,
+      1999,
+      1440,
+      2032
+    ],
+    "correct": "mo",
+    "easy_text": "mo",
+    "tess_text": "mo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:04.989042"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0159.png",
+    "bbox": [
+      1461,
+      1988,
+      1668,
+      2043
+    ],
+    "correct": "sechabeng",
+    "easy_text": "sechabeng",
+    "tess_text": "sechabeng",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:06.877901"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0160.png",
+    "bbox": [
+      1691,
+      1996,
+      1733,
+      2035
+    ],
+    "correct": "le",
+    "easy_text": "le",
+    "tess_text": "le",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:08.321978"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0161.png",
+    "bbox": [
+      1752,
+      1993,
+      1800,
+      2033
+    ],
+    "correct": "lef",
+    "easy_text": "lef",
+    "tess_text": "lef",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:09.793681"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0162.png",
+    "bbox": [
+      1023,
+      2022,
+      1630,
+      2087
+    ],
+    "correct": "tshe je le atametseng boipuso.",
+    "easy_text": "tshe je le atametseng boipuso.",
+    "tess_text": "tshe je le atametseng boipuso.",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:12.265238"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0163.png",
+    "bbox": [
+      1214,
+      2147,
+      1378,
+      2197
+    ],
+    "correct": "THUTO",
+    "easy_text": "THUTO",
+    "tess_text": "THUTO",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:15.437099"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0164.png",
+    "bbox": [
+      1394,
+      2155,
+      1460,
+      2195
+    ],
+    "correct": "YA",
+    "easy_text": "YA",
+    "tess_text": "YA",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:16.731589"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0165.png",
+    "bbox": [
+      1482,
+      2155,
+      1653,
+      2199
+    ],
+    "correct": "DIATLA",
+    "easy_text": "DIATLA",
+    "tess_text": "DIATLA",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:29:19.634539"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0166.png",
+    "bbox": [
+      1064,
+      2250,
+      1334,
+      2312
+    ],
+    "correct": "\"Lefa tiro ya",
+    "easy_text": "\"Lefa tiro ya",
+    "tess_text": "“Lefa tiro ya",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:29:59.662682"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0167.png",
+    "bbox": [
+      1342,
+      2267,
+      1547,
+      2317
+    ],
+    "correct": "me bogolo",
+    "easy_text": "me bogolo",
+    "tess_text": "me bogolo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:30:02.519214"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0168.png",
+    "bbox": [
+      1559,
+      2268,
+      1731,
+      2312
+    ],
+    "correct": "e le kwa",
+    "easy_text": "e le kwa",
+    "tess_text": "e le kwa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:30:43.259222"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0169.png",
+    "bbox": [
+      1127,
+      2299,
+      1764,
+      2359
+    ],
+    "correct": "ke eletsa go rutana le basadi ba",
+    "easy_text": "ke eletsa go rutana le basadi ba",
+    "tess_text": "ke eletsa go rutana le basadi ba",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:30:45.625719"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0170.png",
+    "bbox": [
+      1025,
+      2340,
+      1311,
+      2392
+    ],
+    "correct": "batsi metlhala",
+    "easy_text": "batsi   methhala",
+    "tess_text": "batsi metlhala",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:32:44.276443"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0171.png",
+    "bbox": [
+      1322,
+      2358,
+      1376,
+      2398
+    ],
+    "correct": "ya",
+    "easy_text": "ya",
+    "tess_text": "ya",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:32:45.700746"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0172.png",
+    "bbox": [
+      1394,
+      2356,
+      1655,
+      2400
+    ],
+    "correct": "go tlhabolola",
+    "easy_text": "go tlhabolola",
+    "tess_text": "go tlhabolola",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:32:47.300647"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0173.png",
+    "bbox": [
+      1672,
+      2351,
+      1800,
+      2402
+    ],
+    "correct": "matshe",
+    "easy_text": "matshe",
+    "tess_text": "matshe",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:32:48.643984"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0174.png",
+    "bbox": [
+      1027,
+      2393,
+      1052,
+      2420
+    ],
+    "correct": "a",
+    "easy_text": "a",
+    "tess_text": "a",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:32:50.356319"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0175.png",
+    "bbox": [
+      1060,
+      2380,
+      1449,
+      2447
+    ],
+    "correct": "malwapa le magae\".",
+    "easy_text": "malwapa le magae\"_",
+    "tess_text": "malwapa le magae ry",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:33:23.790711"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0176.png",
+    "bbox": [
+      333,
+      2470,
+      718,
+      2537
+    ],
+    "correct": "Mrs. Esther Mosinyi",
+    "easy_text": "Mrs. Esther Mosinyi",
+    "tess_text": "Mrs, Esther Mosinyi",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:34:30.211035"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0177.png",
+    "bbox": [
+      1063,
+      2459,
+      1336,
+      2519
+    ],
+    "correct": "Mrs.   Mosinyi",
+    "easy_text": "Mrs.   Mosinyi",
+    "tess_text": "Mrs. Mosinyi",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:34:32.313150"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0178.png",
+    "bbox": [
+      1350,
+      2481,
+      1380,
+      2512
+    ],
+    "correct": "O",
+    "easy_text": "0",
+    "tess_text": "O",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:34:41.165054"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0179.png",
+    "bbox": [
+      1400,
+      2474,
+      1502,
+      2518
+    ],
+    "correct": "buile",
+    "easy_text": "buile",
+    "tess_text": "buile",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:34:42.621488"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0180.png",
+    "bbox": [
+      1517,
+      2478,
+      1578,
+      2520
+    ],
+    "correct": "kal",
+    "easy_text": "kal",
+    "tess_text": "kal",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:34:43.936588"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0181.png",
+    "bbox": [
+      1589,
+      2463,
+      1775,
+      2531
+    ],
+    "correct": "kgatelelo",
+    "easy_text": "kgatelelo",
+    "tess_text": "kgatelelo",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:34:46.420989"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0182.png",
+    "bbox": [
+      1020,
+      2501,
+      1134,
+      2549
+    ],
+    "correct": "thuto",
+    "easy_text": "thuto",
+    "tess_text": "thuto",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:34:49.074049"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0183.png",
+    "bbox": [
+      1143,
+      2507,
+      1339,
+      2558
+    ],
+    "correct": "ya diatla.",
+    "easy_text": "ya diatla.",
+    "tess_text": "ya diatla.",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:34:53.025685"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0184.png",
+    "bbox": [
+      1357,
+      2519,
+      1384,
+      2552
+    ],
+    "correct": "A",
+    "easy_text": "AS",
+    "tess_text": "A",
+    "ocr_text": "",
+    "auto": false,
+    "reason": "all_disagree",
+    "timestamp": "2026-06-08T08:35:09.377809"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0185.png",
+    "bbox": [
+      1406,
+      2520,
+      1800,
+      2565
+    ],
+    "correct": "re kwa Britain basa",
+    "easy_text": "re kwa Britain basa",
+    "tess_text": "re kwa Britain basa",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:35:11.141074"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0186.png",
+    "bbox": [
+      1580,
+      34,
+      1759,
+      99
+    ],
+    "correct": "January,",
+    "easy_text": "January,",
+    "tess_text": "January,",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:35:14.530583"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0187.png",
+    "bbox": [
+      178,
+      574,
+      509,
+      676
+    ],
+    "correct": "BOMOLEMO",
+    "easy_text": "BOMOLEMO",
+    "tess_text": "BOMOLEMO",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:35:18.042183"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0188.png",
+    "bbox": [
+      1740,
+      2266,
+      1805,
+      2311
+    ],
+    "correct": "sek",
+    "easy_text": "sek",
+    "tess_text": "sek",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "majority_2_of_2",
+    "timestamp": "2026-06-08T08:35:22.302367"
+  },
+  {
+    "image": "file 4.jpg",
+    "crop": "file 4_r0189.png",
+    "bbox": [
+      1016,
+      2290,
+      1126,
+      2351
+    ],
+    "correct": "leng,",
+    "easy_text": "leng,",
+    "tess_text": "",
+    "ocr_text": "",
+    "auto": true,
+    "reason": "only_EasyOCR",
+    "timestamp": "2026-06-08T08:35:24.413834"
   }
 ]

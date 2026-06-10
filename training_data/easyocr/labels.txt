@@ -1,323 +1,170 @@
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0000.png	noba le tene Mo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0001.png	phuthegong e6
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0002.png	dintsi tse di dirwan o le
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0003.png	Polelo: Lebang Raditladi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0004.png	go ne go (lhotlhomiswa mathata
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0005.png	thata
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0006.png	Go
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0007.png	kgonega gore ka ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0008.png	Dinope
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0009.png	Montshwari Oteng
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0010.png	go kwala dibuka mo Botswana
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0011.png	mothale
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0012.png	Botswana
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0013.png	6
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0014.png	nne Ie;
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0015.png	{Jo ba go Iekwa go
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0016.png	4
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0017.png	rarabolola:
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0018.png	tlotla
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0019.png	6
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0020.png	kgolo & € tla
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0021.png	Ic
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0022.png	Mo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0023.png	Botswana;
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0024.png	go kwala
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0025.png	(u
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0026.png	Bontsi jwa bakwadi bo ne jwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0027.png	iefatshe Ia Aferika
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0028.png	dibuka gontso go
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0029.png	sa tloilwiwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0030.png	dumalana gorebukaya Botswana
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0031.png	Sebui se sengwe Rre Sebonia
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0032.png	thata Ese gorega gora bakwadi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0033.png	6 ka tswa ka di le dintsi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0034.png	Mathata
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0035.png	re
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0036.png	bakwadi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0037.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0038.png	Aferika
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0039.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0040.png	moro, {ela € le gore batho ga ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0041.png	4
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0042.png	selegae, pharologanyo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0043.png	0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0044.png	6
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0045.png	lebaganye
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0046.png	Ie
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0047.png	mathata
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0048.png	a
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0049.png	96
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0050.png	isebakebakgothadiwe goitsosa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0051.png	golang
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0052.png	fa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0053.png	gare
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0054.png	ga
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0055.png	bahumi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0056.png	le
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0057.png	itshupa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0058.png	mo tirong ya bone mo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0059.png	gjore ba kwale dibuka tse d buang
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0060.png	bahumanegi,
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0061.png	ditoropo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0062.png	Ie
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0063.png	go setseng go ama le yone tiro
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0064.png	ka ditirafalo tsa Setswana; Ga go
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0065.png	dikgaolo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0066.png	Ie
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0067.png	tsone
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0068.png	di
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0069.png	ne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0070.png	tsa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0071.png	Rre Seboni a re,kgotsa mokwadi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0072.png	Ise go ke rne le sepa sa miofuta
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0073.png	Umriakwa € le dilo tsa botlhokwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0074.png	yo eleng ene & le esi fa gare ga
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0075.png	go fitlhola
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0076.png	ba Iekgotla Ia
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0077.png	tse
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0078.png	bakwadi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0079.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0080.png	mono
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0081.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0082.png	ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0083.png	batho ba gagabo,
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0084.png	0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0085.png	Iebagana le
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0086.png	pakwud
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0087.png	ro Botswana, (Writers
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0088.png	kwalang ka tsone_
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0089.png	mathata
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0090.png	0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0091.png	gore
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0092.png	a
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0093.png	0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0094.png	ka kwala
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0095.png	Associafion
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0096.png	0{
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0097.png	Borswana)
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0098.png	Rre Andrew Sesinyi; yo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0099.png	sa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0100.png	jaaka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0101.png	bakwadi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0102.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0103.png	ko Yuropa,
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0104.png	(WABO) ,
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0105.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0106.png	intsha
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0107.png	mhaswe
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0108.png	tswang go
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0109.png	kwala
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0110.png	buka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0111.png	kana aoka kwala fela ka ditirafalo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0112.png	dinaleng
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0113.png	bidiwang
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0114.png	'Love on the Rocks
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0115.png	tsa Aferika
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0116.png	Mo bosherig, WABOle Natiorial
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0117.png	ne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0118.png	a re
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0119.png	Go na le dipolelo tse
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0120.png	Erile & tswelela
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0121.png	a re, dibuka ke
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0122.png	Book
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0123.png	Development Council
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0124.png	eseng tsa boammaruri tsa gore
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0125.png	tsone
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0126.png	di
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0127.png	supang mokgwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0128.png	wa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0129.png	(NBDC) Ie Botswana Library
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0130.png	ga go kitla go nna le bakwadi mo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0131.png	batho; Rre Seboni
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0132.png	0 ne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0133.png	a ipotsa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0134.png	Associafion (BLA) ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0135.png	rc
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0136.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0137.png	lefatshing lele itidimaletsengjaaka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0138.png	gore mmoki ka na mokwadi mo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0139.png	ruiaganya puisanyo € e neng ya
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0140.png	Botswana. Ga go na batho ba ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0141.png	Botewana
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0142.png	0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0143.png	ipona
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0144.png	a wela kafa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0145.png	ishwarolwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0146.png	kwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0147.png	National
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0148.png	Museum and
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0149.png	Art Gallery
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0150.png	emeng golo g0 le gongwe ba sa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0151.png	Ketihakoring lefe mo mekgweng
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0152.png	g0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0153.png	rotloeis;a setsnaba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0154.png	le bakwadi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0155.png	tswelelepele
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0156.png	mme Botswana Ie
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0157.png	ne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0158.png	a
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0159.png	re
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0160.png	morafe mono
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0161.png	g0 arrogela mokwalo wa dibuka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0162.png	yone
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0163.png	e na le mathata
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0164.png	0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0165.png	polotk ,
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0166.png	Aenngantse
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0167.png	ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0168.png	botshelo jwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0169.png	Ie go tIhagatala
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0170.png	ro tirora
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0171.png	ya
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0172.png	selegae le itsholelo a eleng gore
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0173.png	seruropo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0174.png	le
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0175.png	jwa selegae
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0176.png	ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0177.png	teng
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0178.png	bakwadi ba dibuka ba ka kwala
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0179.png	Jkutto, boitshwaro, dikakanyo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0180.png	Bakwadi ba Botswana ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0181.png	ne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0182.png	ka sone
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0183.png	g a t
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0184.png	h e g 0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0185.png	( S €
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0186.png	d
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0187.png	ba alediwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0188.png	go busianya ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0189.png	Mme Bessie Head,
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0190.png	mokwvae
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0191.png	ganyeng
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0192.png	ne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0193.png	a
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0194.png	re
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0195.png	dintlha tse di ishwanang le "kafa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0196.png	wa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0197.png	dibuka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0198.png	di
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0199.png	Je
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0200.png	dintsi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0201.png	iSk
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0202.png	310
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0203.png	" .di
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0204.png	O
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0205.png	ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0206.png	kwala jang
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0207.png	ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0208.png	bakwadi ba dibukabaka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0209.png	'dirisang
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0210.png	buang
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0211.png	ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0212.png	Botswana,
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0213.png	ne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0214.png	Mar; . { ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0215.png	farologanyeng ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0216.png	ngwao ya bone mo go kwaleng;
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0217.png	tswelela ka gore, go kwala dibuka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0218.png	Uhatogaryo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0219.png	gape
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0220.png	mathata
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0221.png	8
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0222.png	Mme Bessie Head , Rre M LA
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0223.png	go ikaegile thata mo tlholegong
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0224.png	okediwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0225.png	ke
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0226.png	gore  batho
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0227.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0228.png	le
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0229.png	Kgasa, le Rre R D Molefe, Cedric
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0230.png	ya
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0231.png	morafe_
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0232.png	ne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0233.png	3
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0234.png	re
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0235.png	Mo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0236.png	bantsi mono ga ba itse go bala
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0237.png	Thobega le Rre C, Motlhasedi ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0238.png	Botswana re fitlhela go sa ame
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0239.png	Le fa go ntse jalo babui bangwe
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0240.png	morafe, fa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0241.png	mokgwa wa dilo le
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0242.png	ba
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0243.png	re
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0244.png	ba supa gore puo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0245.png	e ya
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0246.png	speakers
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0247.png	at
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0248.png	the crowd
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0249.png	them
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0250.png	D p
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0251.png	symposium
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0252.png	creative writers)
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0253.png	tne
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0255.png	one
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0256.png	of
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0257.png	to
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0258.png	Syinposium
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0259.png	On
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0260.png	creative writers
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0261.png	speakers:
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0262.png	Fa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0263.png	you
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0264.png	spectacles is the Iady 0s
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0265.png	emphasising
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0266.png	4
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0267.png	point
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0268.png	(no
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0269.png	Bontina
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0270.png	chair of
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0271.png	'
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0272.png	di
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0275.png	80
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0276.png	(MAGARENG
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0277.png	Wa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0278.png	80
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0279.png	GA BONE
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0280.png	Ka
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0281.png	DP
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0282.png	o
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0283.png	ele (goya kafa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0284.png	KE
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0285.png	WABO;
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0286.png	Ya
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0287.png	botlhokwa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0288.png	Yo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0289.png	6
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0290.png	6
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0291.png	leng
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0292.png	wa bala
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0293.png	Tumedi
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0294.png	digalase ke ene
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0295.png	K
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0296.png	0
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0297.png	tilo wa
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0298.png	mogolo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0299.png	anamang
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0300.png	Above
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0301.png	part of it
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0302.png	(among
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0303.png	Ine
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0304.png	aspiring
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0305.png	professor
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0306.png	Facing
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0307.png	listen
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0308.png	attentively
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0309.png	auring
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0310.png	the
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0311.png	Seatinolo
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0312.png	Putting
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0313.png	Tumedi;
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0314.png	the
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\IMG_20250723_103630_478_region_0315.png	BAKWADI
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0000.png	CS1428 Programming Language Translation
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0001.png	TEST [
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0002.png	Duration: 50 min
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0003.png	Total Marks: 36
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0004.png	Date: March 2026
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0005.png	Question 1[16 Marks]
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0006.png	#
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0007.png	Draw a DFA accepting the
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0009.png	a. [2]
-C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\TEST_region_0010.png	6)
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0000.png	2
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0001.png	P O E M
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0002.png	K G O M O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0003.png	M a l a t a i k a n o k e n g k e a o s h a o s h a N n a k e t l a a i t o k a f e l a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0004.png	N n o n s o n s o f a k e e b u a o t s e e k g o l e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0005.png	P h e n a l i t h i f a e l e g o n e R r a p h a l a o t l a a t s e r e m a R o n a b a s i m a n e r e t l a a a t l a r e l a b o n n y e p a u n g K g o m o k h u n w a n a B e n t l a l a p a r e t l a a e j a m o g o p a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0006.png	B e n t l a l a p a k g o m o y a s e r e n a e g a t a k a b o r e p e M o k g o k g o n o n o w a m o g a t l a e o a k g a m a t s e t s e l e k o T h e l e n g e a k g a l e k u k a l e g o l o s e f e p a b a l a l a l e d i k h u t s a n a N n a e r i l e k e s a l e m m o t l a n a k a g a m e l w a s e f a k o p h a t s i m a n e K e t i a m o t i a l e m o d i p a g o t w e m o r e n a o n e a n k a k o b a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0007.png	S a k a n e n g e k g o r o t l h a f e l a k g o m o y a s e g o s i
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0008.png	N t s i d i e k g o b o k a n e d i b a t l a m a e l e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0009.png	S e b o b a l e s o n e s e t s i l e k a l o s i k a k o o t e m e t e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0010.png	S e t s i l e g o a n y w a m a t u t e a b o t l h a l e p h a l a f a l e n g B a n a e t s h o t s e t s u a t l a d i t h u l a g a n y a n e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0011.png	K e b o M m a p e r e t l a , K o s t e r e , S u p r e t s e O l e s e b u i i k o k e m o w a o k a f e l a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0012.png	O g o l o d i k a l e t s e t s e l a B a t l o k w a K a m a d u o a y o n e l o i n a a k a n y e l e b a B M C K o E E C g o n e l o k a t l o g a l a u t l w a d i k i n a n e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0013.png	B e n t l a l a p a l e t l h o g e l a l e a t i s a l e s a k a l a b a d i d i K e m m a k g w a n t h e m o t l h o k i s a b a n n a b o r o k o A g a y a r e m a l o b a r e l e k w a m a d i s o n g R a u t l w a b a a b o b a e g o l o d i k a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0014.png	B a r e k h u n w a n a e n a k a d i d i g w e t l h a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0015.png	K e m m a s e l e s e k h u m i s a d i k g o s i e a t i s i t s e m e r a k a L e T s h u k u d u t s h o j w e o k u i l e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0016.png	M o d i p e e n e a k g o r o t l h a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0017.png	A r e y o k e m a l a p a m o g a m e l w a d i k h u m a g a d i N g w e t s i y o n e l o e n e e l e m a s i m a s w a a n a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0018.png	L e k u k a l e b a p o g e b a n a b a l a l e m p a e t u k a m o l e l o
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 10_line0019.png	B y K g o t l a M p o l a i s e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0000.png	2 0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0001.png	2 0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0002.png	K U T L W A N O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0003.png	D I P E L E S A D I L E T S W E K E M O P A L O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0004.png	J a n u a r y , 1 9 6 6
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0005.png	P u s o e H i r a D i t e r e k e r e g o L e m e l a b a b a I k w a d i s i t s e n g m o B a l e m i s i n g
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0006.png	P U L A y a n t l h a e n e l e m o k g w e d i n g y a N g w a n a t s e l e , m m e k a b o - f e f o b a L e p h a t a l a T e m o b a e m e l e l a g o l e m e l a b a t h o b a b a i k w a d i - l e n g m a i n a m o B a l e m i s i n g b a d i k g a o l o . E n e y a r e k a g o t l h a l o g a n y a f a l e u b a l a d i n g w a g a l e o n a d i t s e d i r u i w a k a m o p a l o m o d i p e l e s a d i s a n o n o f a n g g o g o g a m e g o m a , G o r o m e n t e a h i r a d i t e r e k e r e t s e d i t o n a t s e d i n c h a m o g o b o o - r a - M a s s e y - F e r g u s o n d i l e 1 6 . D i n e t s a a b i w a k a d i k g a o l o t s o t l h e t s a B o t s w a n a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0007.png	M m o g o l e t s e 1 5 0 t s e d i r u i l w e n g k e b a a g i b a l e f a t s h e l e ( b o n t s i e l e t s a b a l e - m i b a B a t s w a n a ) , d i n e t s a t s e n a m o l e - s h u k a s h u k e n g l a g o b e e l a b a t h o d i t e m a . G o n o n o t s h a P u s o g o t h u s a s e c h a b a j a a -
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0008.png	n a , B a n k a y a S e c h a b a y a D i t l h a b o l o l o e n e y a a b a R 3 0 , 0 0 0 g o d i r i s i w a m o k h i - r o n g y a l e t s e m a . D i t e r e k e r e t s o t l h e t s e d i h i r i l w e n g b e n g b a t s o n e b a d u e t s w e k a m a d i a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0009.png	F i v e o f t h e 1 6 n e w M a s s e y - F e r g u s o n t r a c t o r s h i r e d b y t h e D e p a r t m e n t o f A g r i c u l t u r e w i t h a l o a n g r a n t e d b y t h e N a t i o n a l D e v e l o p m e n t B a n k , L o b a t s i .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 3_line0010.png	K e d i n g w e t s a d i t e r e k e r e t s e d i n e n g d i h i r i l w e k e P u s o g o t h o l o g a s e c h a b a m o t e m o n g y a b o t s h e l o j o b o s w a f a d i t s w e n g k e l e u b a . S e t s e r w e k e H a r s h R a m o l e - f h e m o L o b a t s i
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0000.png	2 4
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0001.png	K U T L W A N O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0002.png	J a n u a r y , 1 9
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0003.png	G O I P O P A M O M A L W A P E N G
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0004.png	G o T l h o k e g a m o S e c h a b e n g s e s e S i m o l o l a n g B o i p u s o
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0005.png	B O M O L E M O j a b a s a d i b a s e c h a b a g o t l h a b o l o l a s e e m o s a m a t s h e a m a l w a p a a b o n e k a d i t i r o t s a d i a t l a , g o r u t a n a g o g o d i s a b a k a d i j o t s e d i o t l a n g m e b e l e , l e g o i p o p a k a m e k g a t l h o e e f a r o l o g n y e n g b o b u i l w e k e M r s . E s t h e r M o s i n y i ( 4 0 ) m o L o b a t s i C o m m u n i C e n t r e m o b o f s e n g . M o n g w e w a m a t i c h a r a a T T C , M r s . M o s i n y i t s w a t h u t o n g y a b a s a d i g o i p o p a m o m a l w a p e n g ( H o u s e C r a f t s ) l o b k a l w a n g w a g a k w a L o n d o n . 7
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0006.png	M r s . E s t h e r M o s i n y i
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0007.png	B a s a d i b a L o b a t s i b a M o k g a t l h o Y W C A b a g o m p i e n o e k a n n a n g n g w a w a b o r a r o b a i t h e r i l e g o i t s o s a m o b t s h e l o n g j a t s w e l e l o p e l e k a g o i t i r e l a d i a t l a ( I k e t l e e t s o ) , b a n e b a r e r i s a n a d i r a m o l e t l o n y a n a g o r e b a s a d i b a m o t w a P e l e n g l e N e w L o o k b a t l e b a k g o g o a b e l w a k e M r s . M o s i n y i l e s e l i l e t h u l a g a n y o y a G o r o m e n t e a t s w a n g g o b a p a l a k w a E u r o p a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0008.png	K A K G A T L H E G O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0009.png	P a l o y a b a s a d i b o n t s i n y a n a e l e M o k g a t l h o w a " Y " , b a n a l e b a n n a b a f e t e 1 0 , b a r e e d i t s e k a k g a t l h e g o , M M o s i n y i a r e : " K e e l e t s a h a l o e k a b o t l e t s e b a s a d i l e b a n n a b a P e l e n g g o r e b a a b e l e l e s e d i l e k e t s w a n g g o l e b a p a k w a s e c h a b e n g s a M a e s i m a n e . K e l e b o P u s o y a B o t s w a n a g o n t h u l a g a n y e t t s h i a m e l o y a l o e t o , l e m o n n a w a m e n t h e b o l a g o y o t s a y a t h u t o y a g o i p o m a l e b e l a . T h u t o y a m o f u t a o k e l e s e l a b o a m m a a r u r i m o s e c h a b e n g l e l e f t s h e j e l e a t a m e t s e n g b o i p u s o .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0010.png	T H U T O Y A D I A T L A
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0011.png	" L e f a t i r o y a m e b o g o l o e l e k w a s e k l e n g , k e e l e t s a g o r u t a n a l e b a s a d i b a L b a t s i m e t l h a l a y a g o t l h a b o l o l a m a t s h e a m a l w a p a l e m a g a e " .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 4_line0012.png	M r s . M o s i n y i o b u i l e k a k g a t e l e l o a t h u t o y a d i a t l a . A r e k w a B r i t a i n b a s a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0000.png	J a n u a r y , 1 9 6 6
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0001.png	K U T L W A N O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0002.png	b a m e k g a t l h o b a t l h a g a f a l e t s e g o i t i r e l a k a d i a t l a d i t i r o t s e d i m o l e m o m o b o - t s h e l o n g j a m a l w a p a a b o n e l e m o s e c h a - b e n g s a b o n e k a k a k a r e t s o . R e n e r e r u t w a g o a p a y a m e t h a l e y a d i j o k a f a m o k g w e n g w a b o t s w e l e l o p e l e l e g o f e p a b a n a m o m a g a e n g l e m o d i k o l e n g . K a d i n a k o t s e d i n g w e r e n e r e e t e l a m a f e l o a a k g a t l h a n g k a g o f a r o l o g a n a , m m e g o t l h e r a a m o g e l a l e s e d i l a t h u t o y a b o t s h e l o j a m a l w a p a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0003.png	E r i l e r e l a t e l e t s e g o i t s e k a g a b o m o - l e m o j a m o f u t a o w a t h u t o , r a l e m o s w a f a g o o t l a b a n a k a t s h w a n e l o g o t h u s a g o d i r a s e c h a b a s a b a s a d i l e b a n n a m e b e l e l e d i t l h a l o g a n y o t s e d i n o n o f i - l e n g . R a l e m o g a s e n t l e g o r e f a b a n a b a b a n t s i b a r e t e l w a k e g o t s h w a r a d i t h u t o y a b o e l e k a n t a t a y a l e g a b a ( t l a l a ) .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0004.png	B O I K U E L O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0005.png	R e n e r a r u t w a f a t i r o y a g o f e p a b a n a d i j o m o d i k o l e n g e s i m o l o t s w e k e b a s a d i m o m e k g a t l h o n g y a b o n e . B a n e b a t s h w a - r a g a n y a d i a t l a g o r e k a d i j o l e d i l w a n a t s a g o a p a y a g o t h u s a b a n a . M m e k w a m o r a g o f a g o r o m e n t e a l e m o g a t i r o e n t l e a e t s a y a ; g o m p i e n o d i k o l e d i f i w a k e M m u s o d i j o .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0006.png	J a a n o n g M r s . M o s i n y i a d i r a b o i k u e l o m o b a s a d i n g b a L o b a t s i g o t s e n a m e k g a - t l h o . A r e " m o k g a t l h o g a s e w a b a h u m i , g a s e w a b a r u t e g i ; k e w a b a s a d i b a m a e - m o o t l h e f e l a b a m o t s e . M o m e k g a t l h o n g b a s a d i b a k a i t h u t a g o t l a m e l a b a m a l w a p a a b o n e l e g o o t l a b a n a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0007.png	G o d i r a s e s u p o s a g o i t i r e l a k a d i a t l a , M r s . M o s i n y i o n e a a p e r e s e a p a r o s e s e - n t l e s e a s e i t i r e t s e n g k w a L o n d o n . K e m o - s e g i .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0008.png	K w a m o r a g o M r s . M o s i n y i o a r a b i l e K U T L W A N O k a g o r e " m o t h u t o n g e k e n e k e t l h a k a n y e l e b a s a d i b a d i c h a b a t s e d i n t s i ; w a B o t s w a n a e l e n n a f e l a . G o n e g o s e n a b a L e s o t h o l e S w a z i l a n d , m m e r a i t u m e l e l a d i t h u t o t s a t l h o g o l e t s a d i a t l a " .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0009.png	K w a g a a b o M r s . M o s i n y i k e L e s o t h o . O r i l e a s e n a g o d i r a " p o s t - m a t r i c " k w a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0010.png	2 5
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0011.png	H e a l d t o w n a t l a m o B o t s w a n a g o s i m o l o l a t i r o y a b o t i c h a r a m o T T C e s a l e k w a K a n y e k a 1 9 5 0 . M o r a g o n y a n a a t s e w a k e M r . S . B . M o s i n y i , m o k w a l e d i w a C o l l e g e m o L o b a t s i .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0012.png	G A S E B O T S I E T S I
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0013.png	M o d u l a - s e t i l o w a l e k a l a l a Y W C A m o L o b a t s i , M r s . N a o m i E l i s h a o r i l e a l e - b o g e l a M o k g a t l h o g o i t h a o p a g o d i r e l a M r s . M o s i n y i m o l e t l o n y a n a w a k a m o g e l o , a m o t s h w a n t s h a n y a l e m o s a d i y o a r i l e n g a s e n a g o b o n a m a d i a a n e n g a m o l a - t l h e g e t s e a l a l e t s a d i t s a l a g o i t u m e l a l e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0014.png	e n e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0015.png	M r s . E l i s h a o b o l e l e t s e K U T L W A N O g o r e b a s a d i b a B o t s w a n a j a a n o n g b a l e - m o g a b o m o l e m o j a m o k g a t l h o w a " Y " m m e b a s e t s e b a o t s e n a k a k g o l o l e s e g o . A t h e p e l e b a n e b a o g a n a , b a r e k e " d i l o t s a b a h u m i k a n a t s a b a t s i e t s i b a R i p a b l i - k i " .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0016.png	T i r o y a m o l e t l o n y a n a w a k a m o g e l o e w e d i t s w e k e M r s . L e s e g o M o l a p o k a m a - n t s w e a k g o t h a t s o m o b a s a d i n g b a m o t s e . T i r o y a t s w a i s i w a k a d i p i n a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0017.png	K E L E T S O
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0018.png	K e l e t s o y a g o b u a l e b a t h o b a m o t s e k a m o s o l a w a t h u t o y a g o i p o p a g a b a s a d i k a d i t i r o t s a m a l w a p a e u m a k i l w e k e M r . J . M . S e g a n o , t i c h a r a w a H i g h e r P r i m a r y , y o o n e n g a l e m o t s a m a i s i w a t i r o .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0019.png	M o h o f e l o n g g a n o w a t e e , m e t s i - m o n a t e l e d i k u k u t s e d i m e d i w a n g f e l a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0020.png	G o p h a t l a l e t s w e b a e t i b a k g o d i s e g i l e g o r e b a s a d i b a b a s a i n a a k a n y e n g l e m e - k g a t l h o b a l a t l h e g e l w a k e t s h i a m e l o y a l e s e d i l a g o t s h o l e t s a s e c h a b a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 5_line0021.png	S U P P O R T O U R A D V E R T I S E R S T H E Y S U P P O R T U S
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0000.png	P o l e l o : L e b a n g R a d i t l a d i D i n e p e : M o n t s h w a r i O t e n g
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0001.png	M o B o t s w a n a , g o k w a l a g a d i b u k a g o n t s e g o s a t i o t l w i w a t h a t a . E s e g o r e g a g o n a b a k w a d i m o n o , f e l a e l e g o r e b a t h o g a b a i s e b a k e b a k g o t h a d i w e g o i t s o s a g o r e b a k w a l e d i b u k a t s e d i b u a n g k a d i t i r a f a l o t s a S e t s w a n a . G a g o i s e g o k e n n e l e s e p a s a m o f u t a o , g o f i t l h e l a b a l e k g o t l a l a b a k w a d i m o B o t s w a n a , ( W r i t e r s A s s o c i a t i o n o f B o t s w a n a ) ( W A B O ) , b a i n t s h a m a s w e d i n a l e n g . "
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0002.png	M o b o s h e n g , W A B O l e N a t i o n a l B o o k D e v e l o p m e n t C o u n c i l ( N B D C ) l e B o t s w a n a L i b r a r y A s s o c i a t i o n ( B L A ) b a n e b a r u l a g a n y a p u i s a n y o e e n e n g y a i s h w a r e l w a k w a N a t i o n a l M u s e u m a n d A r t G a l l e r y g o r o t l o e t s a s e t s h a b a l e b a k w a d i " g o a m o g e l a m o k w a l o w a d i b u k a l e g o t l h a g a f a l a m o t i r o n a y a t e n g . "
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0003.png	B a k w a d i b a B o t s w a n a b a n e b a l a l e d i w a g o b u s i a n y a k a d i n t i h a t s e d i t s h w a n a n g l e " k a f a b a k w a d i b a d i b u k a b a k a d i r i s a n g n g w a o y a b o n e m o g o k w a l e n g . "
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0004.png	M m e B e s s i e H e a d , R r e M . L . A . K g a s a , l e R r e R . D . M o l e f e , C e d r i c T h o b e g a l e R r e C . M o t l h a s e d i b a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0005.png	n e b a l e t e n g . M o p h u t h e g o n g e o g o n e g o t l h o t l h o m i s w a m a t h a t a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0006.png	a g o k w a l a d i b u k a m o B o t s w a n a g o b a g o l e k w a g o a r a r a b o l o l a . B o n t s i j w a b a k w a d i b o n e j w a d u m a l a n a g o r e b u k a y a B o t s w a n a e k a t s w a k a d i l e d i n t s i . M a t h a t a a s e l e g a e , p h a r o l o g a n y o e e g o l a n g f a g a r e g a b a h u m i l e b a h u m a n e g i , d i t o r o p o l e d i k g a o l o l e t s o n e d i n e t s a u m a k w a e l e d i l o t s a b o t l h o k w a t s e b a k w a d i b a m o n o b a k a k w a l a n g k a t s o n e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0007.png	R r e A n d r e w S e s i n y i , y o o s a t s w a n g g o k w a l a b u k a e e b i d i w a n g " L o v e o n t h e R o c k s " o n e a r e , . " G o n a l e d i p o l e l o t s e e s e n g t s a b o a m m a r u r i t s a g o r e g a g o k i t l a g o n n a l e b a k w a d i m o l e f a t s h i n g l e l e i t i d i m a l e t s e n g j a a k a B o t s w a n a . G a g o n a b a t h o b a b a e m e n g g o l o g o l e g o n g w e b a s a t s w e l e l e p e l e , m m e B o t s w a n a l e y o n e e n a l e m a t h a t a o p o l o t i k i . s e l e g a e l e i t s h o l e l o a e l e n g g o r e b a k w a d i b a d i b u k a b a k a k w a l a k a s o n e . "
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0008.png	M m e B e s s i e H e a d , m o k w a d i w a d i b u k a d i l e d i n t s i t s e d i b u a n g k a B o t s w a n a , o n e a t s w e l e l a k a g o r e , g o k w a l a d i b u k a g o i k a e g i l e t h a t a m o t l h o l e g o n g y a m o r a f e . O n e a r e , " M o B o t s w a n a r e f i t l h e l a g o s a a m e m o r a f e , f a m o k g w a w a d i l o l e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0009.png	d i n t s i t s e d i d i r w a n g o l e m o g o l o t h a t a . G o a k g o n e g a g o r e k a k a m o t h a l e o , B o t s w a n a e n n e l e t l o t l a e k g o l o e e t l a a n a m a n g l e l e f a t s h e l a A f e r i k a . "
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0010.png	S e b u i s e s e n g w e R r e S e b o n i a r e b a k w a d i b a A f e r i k a b a l e b a g a n y e l e m a t h a t a a g o i t s h u p a m o t i r o n g y a b o n e m o g o s e t s e n g g o a m a l e y o n e t i r o . R r e S e b o n i a r e , k g o t s a m o k w a d i y o e l e n g e n e a l e e s i f a g a r e g a b a t h o b a g a g a b o , o l e b a g a n a l e m a t h a t a a g o r e a o k a k w a l a j a a k a b a k w a d i b a k o Y u r o p a , k a n a a o k a k w a l a f e l a k a d i t i r a f a l o t s a A f e r i k a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0011.png	E r i l e a t s w e l e l a a r e , d i b u k a k e t s o n e d i s u p a n g m o k g w a w a b a t h o . R r e S e b o n i o n e a i p o t s a g o r e m m o k i k a n a m o k w a d i m o B o t s w a n a o i p o n a a w e l a k a f a l e t l h a k o r i n g l e f e m o m e k g w e n g e O n e a r e m o r a f e m o n o o
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0012.png	g o n g a n t s e k a b o t s h e l o j w a s e t o r o p o l e j w a s e l e g a e k a m a i k u t l o , b o i t s h w a r o , d i k a k a n y o e d i k g a t l h e g o t s e d i f u o g a n y e n g . O n e a r e m o k w a d i o k a k w a l a j a n g k a b a t h o b a b a f a r o l o g a n y e n g k a t l h a l o g a n y o , g a p e m a t h a t a a o k e d i w a k e g o r e b a t h o b a l e b a n t s i m o n o g a b a i t s e g o b a l a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0013.png	L e f a g o n t s e j a l o b a b u i b a n g w e b a n e b a s u p a g o r e p u o e y a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0014.png	A b o v e : P a r t o f t h e c r o w d ( a m o n g t h e m a s p i r i n g c r e a t i v e w r i t e r s ) l i s t e n a t t e n t i v e l y t o s p e a k e r s a t t h e s y m p o s i u m . F a c i n g p a g e ( c l o c k - w i s e ) o n e o f t h e s p e a k e r s : P r o f e s s o r D . P . M o l o t o , o n e o f t h e r e k n o w n e d c r e a t i v e w r i t e r s e m p h a s i s i n g a p o i n t d u r i n g t h e s y m p o s i u m . P u t t i n g o n s p e c t a c l e s i s t h e l a d y o n t h e c h a i r o f W A B O ,
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0015.png	S e a t l h o l o T u m e d i .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0016.png	F a g o d i m o : B o n t l h a b o n g w e j a k o k o a n o e o , ( M A G A R E N G G A B O N E K E B A K W A D I ) b o r e e d i t s e b a b u i k w a p h u t h e g o n g e o . T s e b e n g e l e ( g o y a k a f a m o j i n g ) m o n g w e w a d i b u i P r o f e s s o r D . P . M o l o t o , y o e l e n g m o n g w e w a b a k w t i h a g i s a k a n t i h a y a b o t l h o k w a . Y o o r w e l e n g d i g a l a s e k e e n e m W A B O , S e a t l h o l o T u m e d i
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 6_line0017.png	h a r o n a o t i l o w a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0000.png	a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0001.png	a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0002.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0003.png	0
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0004.png	e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0005.png	M o s e t s a n y a n a y o o , o t l h a l o s i t s e g o r e b o n e t o t a t i r o y a b o n e k e g o t h u b e l a b a t h o m a l w a p a , g o t h i b e l a b o m m e b a b a n y e t s w e n g g o r e b a s e b o n e t h a r i , g o t s h e r e a n y a b a t h o d i t l h o g o , g o s e n y e t s a b a t h o b a b a t s h w e r e n g p h a g e k a m a n g a n a b a l e k a t s a m a t s h e l o , d i k g w e b o b a d i t s w a l e l e t h e k o . A t s w e l e l a k a g o r e b a k g a e t s a m a s a k a a b a b a n g w e g o r e k g o m o t s e o d i s e k a t s a a t l a , a r e m a s i m o b a a l o w a g o r e b e n g b a t s w e k a n y o b a n e e s a f o t l h w a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0006.png	B a g a e t s h o l e m o g a n g g o r e k e b u a k a k g a n g e e n e n g y a f e l e l a k w a l e k g o t l e n g l a S e t s w a n a . M m a g w e n g w a n a a r e b o l o i j o b o n t s e n g b o d i r e g a m o m o t s e n g w a g a g w e o b o u t l w a l e t s e g a l e , k a r e a i t s e k w a Z i m b a b w e l e m o b a p o r o f e t e n g . B o t l h e b a n e b a r e g a b a t s e n e m a r a g a n a - t e n g . G a t w e m o s a d i y o o , e s a l e a t h a i l e n t l o y a k a m o r e t s e p e d i , l e l a g o m p i e n o e g a n e l e l a m o w i n d o w - l e v e l l i n g ' , m m e e t s w a s e n g w e l e s e n g w e s e l e t e n g . N t l o e s e t s e e t h a p e t s w e b a a g i b a b a k a t s h w a r a n g b o r o b a - b o n g w e , b o t l h e b a b o n e d i t u e l o t s a b o n e m m e g a g o n k o e e t s w a n g l e m i n a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0007.png	M a t s a p a d i a t s a y a f a g o r e n g , b a a g i b a n g w e b a t s a y a m a d i b a b o b a s a t l h o l e b a b o w a , f a b a b a n g w e m o t h o f a a s a n t s e a t s w e l e t s e k a t i r o , a i t e w e k e l e r u m o l a s e t l h a b i , s e s e t l a a m o t s a y a n g m a l a t s i a n a m a l e t s e m o d i p h a t e n g t s e d i m o g o t e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0008.png	B a n g w e b a b a b e d i g o k a i w a f a b a i l e b a t l h o k a l e s e g o , b a i k e l a b a d i m o n g . K g w e b o y a s e m a u s u e o l e g o t l h e l e l e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0009.png	K e b u a k e r e r a p e l a n g l o t i y e , l o k o p e M o d i m o g o l o e m e l a , O m o g o l o , e b i l e O p h a l a b a l o i . K g a n g e n e y a t s o s a k g a r u r u k w a l e k g o t l e n g , b a r u t i b a b o n w a m o l a t o w a g o i p h a g a d i k o r o . B o r a t s a l a a g w e m o s a d i b a r e o b a s e n t s e m a i n a g o r e b a a l o w a , m m e e l e e n e m o d i r a d i l o . B a b u a g o r e o t s w a g o b i t s a d i n g a k a k w a Z i m b a b w e g o t l a g o k o l o p a n g w a n a w a b o n e g o r e a s w e l e k w a m e e p o n g y a S o u t h A f r i c a . B a r e e b i l e o e p e t s e s e a p a r o s a k a f a t e n g s a n g w a n a - a - b o n e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0010.png	M o s e t s a n y a n a f a a b a a b o s u p i , a r e b a r u t i g a b a m o l a t o , e b i l e g a g o m m a a g w e y o o b i d i t s e n g n g a k a m o m o t s e n g . A d i k g w a d i t i r a g a l o t s a m o t s e w a g a b o n e , e k e t e m o t h o a k g w e s i w a s e j e s o k e m a n t s w i t s w i d i . M a t l h o g o t s h w e u a a t l h o k a a l e g a n o n g . Y a n e e l w a b e n g g o e r a r a b o l o l a s e l e g a e . M a l o m a a g w e m m a a g w e n g w a n a a r e l e g o k a , l e f a g o k a n n a b o g o l o g o l o j o b o k a e , o s a n t s a n e a t l a a e t s o s a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0011.png	I j o o ! M m a l o w e e ! M m a M a t l h o l a k e b u i l e m o t h o y o m o n t l e , n n y a a m m a , k e t s a m a i l e s e n t l e . A n t s h i e l a k a s e g o , k e e l e d i s e l e r o l e l a t s e l a . B a t h o t l o g e l a n g m o k g w a w a g o r e f a k e f e t a l o a n n y o n n y o b e t s a l o n t s e l o s e b a s e b a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 7_line0012.png	2 9
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0000.png	M A T H O L A A D O B O N A
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0001.png	i t l h d i r t h u
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0002.png	m u
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0003.png	n n
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0004.png	M O S E T S A N Y A N A O T L H O T L H O R A K G E T S I
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0005.png	I j o o ! M m a l o w e e ! N n a g a t w e k e l e b e k a e ; t s e l a k e t s a y a e f e . M p h e n g s e b a k a n y a n a s e , k e r o l e f u t s h e ; f e l a k e n t s e k e t l h o k o m e t s e g o r e k a b u g a e t s h o l o g e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0006.png	K e m a s w a b i t h a t a b a g a e t s h o , g o l o r a y a k e r e g o m p i e n o t o t a , k e t l a k e t s h o t s e k a m o g o t s w a n a , k a k e f i t l h e t s e g o s e t s e g o j e w a . K e n e k a u t l w a l e l a m o n a h u n e g o l o g o n g w e k w a k e s a k a k e n g k a g o u m a k a . G a t w e p h i r i t s h w a n e , k g o t s a s e h i r i t s h w a n a , s e t s e n t s e b a t h o b a m o t s e l e s u k a s u k a , s e r e " k a n t e b o - o o - r a s e m a n g m a n g b a h u d u g e t s e k a e ? K e f i t l h i l e k a p a l a m a t e r e n a k a l e b a g o n e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0007.png	K a f i t l h a k a b a p a l e b o r r e b a b a b e d i , b a k e s a l e n g k e b a e t s e t l h o k o g o s a l e k g a n t e l e . K e n e k a k g o r e l e t s a k g a n g y a b o n e k a m a d u m e , b a a a m o g e l a g o s e t s a p a l e b a f i s a n g p e l o . M m e f e l a s e o s a n t l h a t s w a p e l o . K a i p o l e l a f a k e t l a k a s e l e l o s a g o r e b a n t s h w a r e k a n k o . N n y a a t l h e M o d i m o , a n t l a m a t s h e d i s o , b a s e k a b a n n a b o m o k o t e d i . B o r r e b a , g o t l a g a m e f a g o b o n e g a s e k a g a i t s a d i k g a n g t s a b o n e g o t s w e l e l a . L e f a b a n e b a b u a k a p u o y a I k a l a n g a , r e n e r e l e m m o g o . S e b u i s a r e : " N d o m i b u d z a n t o m b o , s h a n g o y a k a t j i n y i k a t j o s e l e l e . M i s h i n g o i n o e k h w a m u s h a n g o , i n o n y a d z a m e a . K a u t l w a d i t s h i k a r e t s a m e d i n t h a a d i r e t l h w a a t s e b e i t s e e l e . K a i n g w a b a y a m o s i m a n e y o m o s e s a n e , t l h o k w a l w a t s e l a ; k a s a l a e k e t e g a k e y o f a g o b o n e . B a g a e t s h o k e k o p i l e g o r e l o s e m p h e l e l e d i p e l o . K g a n g e k e t s i l e n g g o o e b o l e l e l a e n k w e t s e k e s a b a t l a p e i p i k e e h u p i l e . E b i l e , l e g o y a k a f a p o l e l o n g
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0008.png	2 8
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0009.png	9 9
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0010.png	y a s e b u i s e , t i r a g a l o , e e k g o l o g o t s w a n a . K a i n a n a t h a , k a r e e m p h i t i l e j a n g t o t a ?
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0011.png	K g a n g e , k e k a g a m o s e t s a n y a n a y o o n e n g a l e d i n g w a g a d i r o b a b o b e d i k a n a k o y a t i r a g a l o e o . G o b o l e l w a f a e l e e n e a n e n g a n t s h a k h u d u m o s e k g a p h e n g k a g o n t s h a m o s i k a s e k h u r u m e l o k a d i t i r a g a l o t s e d i m a s w e m o l w a p e n g l w a b o n e . K a m a f o k o a s a t i m a n w e , r r e w a s e b u i a n k o p a g o n n a l e b o n e , a b u a g o r e , g o n g w e e b i l e k e t l a a t s w a k a m o g o p o l o o o b o t o k a , m a b a p i l e m a i k a e l e l o a g a g w e k a k g a n g e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0012.png	M a t h a t a a m o s e t s a n y a n a y o a l e m o g i l w e k e m o r u t a b a n a w a b o n e . G o y a k a f a p u o e n t s e n g k a t e n g , m o s e t s a n a n y a n a y o o , o n e a l e b o r o k o , a t h u l a m e l a m o g a r e g a d i t h u t o , f a a p h a d i m o g a o s i m o l o l a g o b u a . B a r e o n e a b u a d i l o t s e d i t s h o s a n g . E r e k a n a k o y a b o i t a p o l o s o a t l o t l e l e b a b a n g w e g o r e e n e l e r r a a g w e m o g o l o m o t s a l a r r a a g w e l e l e k o k o l a b o n e l a b o " m a s e s e l a - a - f i f i n g " b a l a l a b a d i d i r a b o s i g o . A e t l a a t s h o s a b a b a n g w e a r e : " W e n a , m o t s e w a l o n a g a o a b o l o g o r e p a l e l a b o g o l o g o l o . M m e m a a b a n e r e n e r e o t s h o l e t s e p h e k o e t o n a e e t s w a n g D u r b a n - ' m o r a g a l e b a t i ' - g a t s o g a d i p h e f o d i p a t i n y a n a t s a l o n a t s a b u l e g a t s o t l h e . '
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0013.png	9 9
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0014.png	n g
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0015.png	t l h
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0016.png	b o
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0017.png	b a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0018.png	g a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0019.png	f i
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0020.png	a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0021.png	l e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0022.png	m
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0023.png	I T
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0024.png	b
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0025.png	i t
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0026.png	M o r u t a b a n a o n e a f i t l h a a l o t l e g e l a m m a a g w e m o s e t s a n y a n a k a m a t h a t a a n g w a n a k w a s e k o l o n g . M m e b a e s w e t s a k a g o r e , m m a a g w e n g w a n a o t l a a b o n a g o r e o d i r a j a n g . O n e a t s a y a n g w a n a a m o i s a b a p o r o f e t i n g , b a b a i l e n g b a t l h a l o s a m a t h a t a a n g w a n a . K g a n g e l e g o r e m o s e t s a n y a n a o d i r i s i w a k e b a l o i
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0027.png	a Π
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0028.png	a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0029.png	t :
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0030.png	S
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 8_line0031.png	i h
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0000.png	A
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0001.png	o t s w a n a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0002.png	a n g t o t a ?
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0003.png	y a n a y o o o b e d i k a w a f a e l e g a p h e n g
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0004.png	m e l o k a p e n g l w a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0005.png	e , r r e w a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0006.png	b u a g o r e , o g o p o l o D a g a g w e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0007.png	m a y o a b o n e . G o
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0008.png	a t e n g , p o r o k o , a t o , f a a B a r e o n e k a n a k o g w e g o r e r r a a g w e S e s e l a - a -
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0009.png	A e t l a a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0010.png	n o t s e w a o l o g o l o . s e p h e k o m o r a g a y a n a t s a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0011.png	o t l e g e l a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0012.png	a t h a t a a e s w e t s a a a b o n a g w a n a a e n g b a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0013.png	a n g e l e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0014.png	< e b a l o i
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0015.png	b o s i g o . E b i l e f a m m a n g w a n a a s a i t l h o k o m e l e , o t l a a f e l e l a l e e n e b a m o d i r i s a . M o p o r o f i t i o n e a t s w e l e l a k a g o t h u s a n g w a n a k a d i t h a p e l o . A l a e l a m m a a g w e g o r e o t l a a s e n o l e l w a t s h u p o n n g w e g o n e t e f a t s a s e p o r o f e t e s e o .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0016.png	Y a r e g o i s e g o y e k a e , m m a a g w e n g w a n a a b o n t s h i w a b o t l h o d i j w a n t a y a t l h o g o . E r i l e g o l e b o s i g o a t h a n y a m o b o r o k o n g a u t l w a e k e t e g o m o d u m o w a b a t h o k w a n t l e . A r e o t h a n t s e a l e f a g a r e g a t o r o e e b o i f i s a n g . F a a p h a p h a m a , a f i t l h e l a n g w a n a w a g a g w e a m o p a r a l e t s e a s a t s w a l a m m e a p e g i l e l e t l a l o n y a n a l e l e b o b o a m o m a g e t l e n g , a b e i l e l e f o f a m o t l h o g o n g . G a t w e o n e a t s h o t s e m o g a t l a l e l e o t o , t s a k a t s e e n t s h o . A b o k a m m a a g w e k a m o g a t l a , a b o a a m o i t a a i t a a m o s e h u b e n g k a l e o t o l e o . M a t l h o a a r o t o t s e e k e t e m o r u b i s i o o k a m e t s e m o t s h w a g o n g . M o s a d i a b o i f a t h a t a m o a i l e n g a i k h u r u m e t s a . A u t l w a l e b a t i l e t s w a l e g a . A b i t s a n g w a n a a n t s e a i p i p i l e s e f a t l h e g o k a d i k o b o .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0017.png	P i t s o y a b o b e d i , n g w a n a a a r a b a a i k u t l w a t s a s e n t l e g o r e o t s w a m o b o r o k o n g . A f i t l h e l a a a p e r e j a a k a a n e a m o a p e s i t s e f a a r o b a l a . F a a m m o t s a g o r e d i l o t s e o a n e n g a d i t s h w e r e d i k a e , n g w a n a a b o l e l a f a e n e a n e a s a t s h o l a s e p e a n e a r o b e t s e . S e o s a g a k g a m a t s a m m a a g w e , m m e a l a l a a t l h o r e g i l e b o r o k o . Y a r e k a m a h u b e a n a k a t s a k g o m o , m m e m o t h o a k g o n a g o k a b o n e l a f a l e , m m a a g w e f a a r e o a m o t l h a p i s a a f i t l h e l a t l h a b o t s e p e d i t s e d i s h a f a d i t s w e n g f a g a r e g a m a r a g o . N g w a n a a m m o n t s h a t s e d i n g w e f a g a r e g a m e n w a n a e m e t o n a y a m a o t o .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0018.png	B a g a e t s h o , k a n a r r e y o o n e n g a b u a k g a n g e , o n e a s a k g a l e l e t h e g a n o n g . i k a i l e f a e l e m a l o m a a g w e m m a a g w e n g w a n a . M m e k a g o y a g a p u o y a g a g w e , e n e o n e a g a n a m o t l o g o l o a n y a l e l w a m o l w a p e n g l e o , k g o t s a l o n e l o s i k a l o o . " B a t h u a b a j e b a z o l u l w a n a ' n e x ' b a l o i d o m b o t j o s e l e l e . " A k g w a l e n g a l e l e n e n g l e k a p h a t l o l a l e b o t a l a n t l o .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0019.png	T i r a g a l o y a b o s i g o j o o , y a b a k a m o s a d i m o g o l o g o i k g a t a m e t l h a l a . A f e t a a l o t l e g a p o n a t s h e g e l o y a g a g w e . G o b o l e l w a f a n g w a n a a i l e a r a p e l e l w a t h a t a g o r e a l a t l h e b o l o i , l e m o w a o o m a s w e o t s w e m o g o e n e , a t l e a t s h e l e b o t s h e l o j o b o b o t o k a .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0020.png	M o r a g o g a t h a p e l o y a b a r u t i , n g w a n a a k u a a r e b a m o i t s h w a r e l e . E b i l e a b u a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0021.png	K U T L W A N O J A N U A R Y 1 9 9 5
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0022.png	g o r e b a m o t h u s e m o n n a m o g o l o w a j a s e e n t s h o , o a m o t s h w e n y a . B a r e n g w a n a a t s w a k a t s o n e , a s a d i k g w e s i w e . G o y a k a p o l e l o y a n g w a n a , o t l h a l o s i t s e f a t i r o e y a b o s i g o e s e j a a n o n g a e d i r i l e . A r e d i g o g w a k o t l h o g o n g k e r r a a g w e m o g o l o l e g o r e b o n t s i j w a m a l o k o a l e k o k o l a b o n e k e b a l o s i k a f e l a . T o t a g a g o n a m o t s e n e l e l a , n t l e n g g a d i n g w e t s i . A b o l e l a f a r r a a g w e e l e k o k o b o l o m o l e k o k o n g l e o , n t l e n g g a g a m m a a g w e . M o s e t s a n y a n a a t s w e l e l a k a g o t l h a l o s a g o r e e n e o n y e t s w e k e m o n n a m o g o l o w a j a s e e n t s h o y o g o t w e n g o d i r i l w e m a t h o l w a n e . G o b o l e l w a f a m o n n a m o g o l o y o o e n e e l e m o l e b e l e d i w a l e b e n t l e l e l a r r a a g w e m o g o l o m o s e t s a n y a n a , l e l e s a t l h o l e n g l e d i r a . " W a k a f a j u s t m y s t e r i o u s l y , j u s t b u d z a m i r a c u l o u s l y , n d o m u m a f o k o n t o m b o , " k e a s e b u i . M o s e t s a n y a n a a b u a k a l e n t s w e n y a n a j e l e r o r o m a n g , a r e o f i l w e m o g a t l a l e l e o t o l a k a t s e e n t s h o , g o d i d i r i s a m o g o m m a a g w e . F a a d i d i r i s a m m a a g w e o r o b a l a m o s w i . M m e r r a a g w e m o g o l o l e b a n n a b a l e b a n e , b a m o r w a l e l a k o m o l a p o n g o o g a u f i g o y a g o m o d i r i s a t e n g k a g o f a p a a n a . E n e m o s e t s a n y a n a o s a l a m o n t l o n g f a b o l a o n g j w a g a m m a a g w e l e m o n n a m o g o l o w a j a s e e n t s h o . F a b a b u s a m m a a g w e , b a t l a b a m o t s a y a l e r a j a s e . K a n a k o e o g a a d i r e g o r e m m a a g w e a t s o g e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0023.png	J a a n o n g g o s i m o l o l a l o e t o l w a t i r o y a b o n e , a r e b a s i m o l o l a k a g o y a g o t s a y a r r a a g w e k o G a u t e n g . S e b u i s e , s e k a i l e f a k g a n g e e s a n t s e e m o j a t h a t a , e b i l e a i k a e l e t s e g o e t s o s a k a d i a g e n t e . " K u n g a f i w a k o g a b a l u m e ; n e t h o b o l o i n g a p h u t u k a , m o o s . R e s e t s e r e i t s e m e t l h a l e e l e m e n t s i e e d i r i s i w a n g m o m a e t o n g a l e f i f i . D i k o t s i t s a m a s e l o r e a d i g a k o l o g e l w a ; k o b o t s a m a p a i t s e d i n e n g d i t l o g e t s w e m o m a i s o n g , l e d i t e n g e d i p h a n c h i t s e m m e b a s e n a ' s p a r e - t o i s e . ' M o s e t s a n y a n a o b o l e t s e f a b o n e b a d i r i s a s e t s i d i f a t s i s a g a m m a a g w e . O b o l e t s e f a ' f o r i j i ' e l e l o b e l o , e b i l e e r w a l a g o d i f e t a t s o t l h e . A r e g a e n t s h i w e k a k g o r o , e t s w a k a s e o k o m e l a - b a g w e . A r e e t s w a m o t l h o f o f e l a . R r a a g w e m o g o l o o t l a a b o a e t l o l a , a r e l e l a a t l h o m a k a l e n g o l e f a t s h e , a e p o t a k a f a l e k a f a k a s e d i t s e . G o t l a a b o g o r o t o g a n a m a n e e t o n a y a s e l o . E t l a a r e g o t s w e n g f a b a t s w e l e l e k a m a e t o a b o n e .
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0024.png	K U T L W A N O J A N U A R Y 1 9 9 5
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0025.png	M o s e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0026.png	b o n e b a t h o
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0027.png	n y e t s t s h e r
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0028.png	b a t h o
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0029.png	b a l e
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0030.png	t s w a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0031.png	k g a e t s e o l o w a f o t l h
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0032.png	E k g a n l a S e j o b
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0033.png	g a g k w a
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0034.png	B o t
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0035.png	t e n g n t l o e g a e t s v
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0036.png	e s e t s h
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0037.png	b o m e t s
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0038.png	b a r b a l a t s
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0039.png	s e t
+C:\Users\SKY BREEZE COMPUTERS\Downloads\ocr_project\training_data\easyocr\file 9_line0040.png	n a

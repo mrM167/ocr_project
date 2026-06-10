@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrioOCR — Setswana & English</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:        #0A0F1E;
+    --card:      #111827;
+    --card2:     #1A2235;
+    --border:    #1E2D45;
+    --cyan:      #00D4FF;
+    --cyan-dim:  rgba(0,212,255,0.12);
+    --cyan-glow: rgba(0,212,255,0.25);
+    --green:     #00FF94;
+    --amber:     #FFB800;
+    --red:       #FF4560;
+    --text:      #E8EDF5;
+    --muted:     #5A6A85;
+    --mono:      'JetBrains Mono', monospace;
+    --sans:      'Space Grotesk', sans-serif;
+  }
+
+  html, body { height: 100%; background: var(--bg); color: var(--text); font-family: var(--sans); }
+
+  /* ── Layout ── */
+  .shell { display: grid; grid-template-columns: 300px 1fr; grid-template-rows: 64px 1fr; min-height: 100vh; }
+
+  /* ── Top bar ── */
+  .topbar {
+    grid-column: 1/-1;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 28px;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+  }
+  .topbar-brand { display: flex; align-items: center; gap: 12px; }
+  .topbar-brand h1 { font-size: 20px; font-weight: 700; letter-spacing: -.5px; }
+  .topbar-brand h1 span { color: var(--cyan); }
+  .topbar-brand p { font-size: 12px; color: var(--muted); }
+  .topbar-right { display: flex; align-items: center; gap: 8px; }
+  .badge { padding: 4px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; letter-spacing: .5px; }
+  .badge-cyan { background: var(--cyan-dim); color: var(--cyan); border: 1px solid rgba(0,212,255,.3); }
+
+  /* ── Sidebar ── */
+  .sidebar {
+    background: var(--card);
+    border-right: 1px solid var(--border);
+    padding: 24px 20px;
+    display: flex; flex-direction: column; gap: 24px;
+    overflow-y: auto;
+  }
+
+  .section-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+    color: var(--muted); text-transform: uppercase; margin-bottom: 10px;
+  }
+
+  /* Drop zone */
+  .dropzone {
+    border: 2px dashed var(--border);
+    border-radius: 12px;
+    padding: 28px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: all .2s;
+    position: relative;
+    background: var(--card2);
+    user-select: none;
+  }
+  .dropzone:hover, .dropzone.drag { border-color: var(--cyan); background: var(--cyan-dim); }
+  /* Input sits behind content; clicking the label triggers it instead */
+  .dropzone input { display: none; }
+  .dropzone label {
+    position: absolute; inset: 0; cursor: pointer; border-radius: 12px;
+  }
+  .dropzone .dz-title { font-size: 13px; font-weight: 600; margin-bottom: 4px; pointer-events: none; }
+  .dropzone .dz-sub { font-size: 11px; color: var(--muted); pointer-events: none; }
+  .dropzone .dz-tag {
+    display: inline-block; margin-top: 10px;
+    padding: 3px 8px; border-radius: 4px;
+    background: rgba(255,184,0,.12); color: var(--amber);
+    font-size: 10px; font-weight: 700; letter-spacing: .5px;
+    pointer-events: none;
+  }
+
+  /* Preview */
+  .preview-wrap {
+    border-radius: 10px; overflow: hidden; border: 1px solid var(--border);
+    display: none; position: relative;
+  }
+  .preview-wrap img { width: 100%; display: block; max-height: 180px; object-fit: cover; }
+  .preview-name {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: rgba(10,15,30,.85); padding: 6px 10px;
+    font-size: 11px; color: var(--muted); font-family: var(--mono);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+
+  /* Engine toggles */
+  .engine-list { display: flex; flex-direction: column; gap: 8px; }
+  .engine-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 14px; border-radius: 8px;
+    background: var(--card2); border: 1px solid var(--border);
+    cursor: pointer; user-select: none; transition: border-color .15s;
+  }
+  .engine-item.active { border-color: var(--cyan); }
+  .engine-item .e-left { display: flex; align-items: center; gap: 10px; }
+  .engine-item .e-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); transition: background .15s; }
+  .engine-item.active .e-dot { background: var(--cyan); box-shadow: 0 0 6px var(--cyan); }
+  .engine-item .e-name { font-size: 13px; font-weight: 500; }
+  .engine-item .e-conf { font-size: 11px; color: var(--muted); font-family: var(--mono); }
+  .toggle { width: 34px; height: 18px; border-radius: 9px; background: var(--border); position: relative; transition: background .15s; }
+  .engine-item.active .toggle { background: var(--cyan); }
+  .toggle::after { content:''; position:absolute; width:12px;height:12px;border-radius:50%;background:#fff;top:3px;left:3px;transition:transform .15s; }
+  .engine-item.active .toggle::after { transform: translateX(16px); }
+
+  /* Run button */
+  .btn-run {
+    width: 100%; padding: 14px;
+    background: linear-gradient(135deg, #003082, #00D4FF);
+    border: none; border-radius: 10px;
+    color: #fff; font-family: var(--sans); font-size: 14px; font-weight: 700;
+    letter-spacing: .5px; cursor: pointer;
+    transition: opacity .15s, transform .1s;
+    position: relative; overflow: hidden;
+  }
+  .btn-run:hover { opacity: .9; transform: translateY(-1px); }
+  .btn-run:active { transform: translateY(0); }
+  .btn-run:disabled { opacity: .4; cursor: not-allowed; transform: none; }
+  .btn-run .spinner {
+    display: none; width: 16px; height: 16px;
+    border: 2px solid rgba(255,255,255,.3); border-top-color: #fff;
+    border-radius: 50%; animation: spin .7s linear infinite;
+    position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
+  }
+  .btn-run.loading .spinner { display: block; }
+  @keyframes spin { to { transform: translateY(-50%) rotate(360deg); } }
+
+  /* ── Main area ── */
+  .main { padding: 24px; display: flex; flex-direction: column; gap: 20px; overflow-y: auto; }
+
+  /* Confidence gauge row */
+  .gauge-row { display: grid; grid-template-columns: 180px 1fr; gap: 16px; align-items: center; }
+  .gauge-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px 16px;
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+  }
+  .gauge-wrap { position: relative; width: 120px; height: 120px; }
+  .gauge-wrap svg { width: 120px; height: 120px; transform: rotate(-90deg); }
+  .gauge-bg { fill: none; stroke: var(--border); stroke-width: 8; }
+  .gauge-fill { fill: none; stroke-width: 8; stroke-linecap: round; transition: stroke-dashoffset 1s cubic-bezier(.4,0,.2,1), stroke .5s; }
+  .gauge-label {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  .gauge-pct { font-size: 26px; font-weight: 700; font-family: var(--mono); line-height: 1; }
+  .gauge-sub { font-size: 10px; color: var(--muted); margin-top: 2px; }
+  .gauge-title { font-size: 11px; color: var(--muted); font-weight: 600; letter-spacing: .5px; text-transform: uppercase; }
+
+  .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; flex: 1; }
+  .stat-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 18px 20px;
+  }
+  .stat-card .s-val { font-size: 28px; font-weight: 700; font-family: var(--mono); line-height: 1; margin-bottom: 4px; }
+  .stat-card .s-lbl { font-size: 11px; color: var(--muted); font-weight: 500; }
+  .stat-card.cyan .s-val { color: var(--cyan); }
+  .stat-card.green .s-val { color: var(--green); }
+  .stat-card.amber .s-val { color: var(--amber); }
+
+  /* Text output + charts row */
+  .mid-row { display: grid; grid-template-columns: 1fr 340px; gap: 16px; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; overflow: hidden;
+  }
+  .card-head {
+    padding: 14px 20px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .card-head h2 { font-size: 13px; font-weight: 600; }
+  .card-body { padding: 20px; }
+
+  .text-output {
+    font-family: var(--mono); font-size: 13px; line-height: 1.8;
+    color: var(--text); white-space: pre-wrap;
+    min-height: 220px; max-height: 380px; overflow-y: auto;
+    display: block; width: 100%; word-break: break-word;
+  }
+  .text-output.empty {
+    color: var(--muted); font-style: italic;
+    font-family: var(--sans); font-size: 13px;
+    display: flex; align-items: center; justify-content: center;
+    min-height: 220px;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 5px; height: 5px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+  /* Download buttons */
+  .dl-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn-dl {
+    padding: 8px 16px; border-radius: 8px; font-family: var(--sans);
+    font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid;
+    transition: all .15s; display: flex; align-items: center; gap: 6px;
+  }
+  .btn-dl.pdf  { color: var(--red);   border-color: rgba(255,69,96,.3);  background: rgba(255,69,96,.08); }
+  .btn-dl.docx { color: var(--cyan);  border-color: rgba(0,212,255,.3);  background: var(--cyan-dim); }
+  .btn-dl.txt  { color: var(--green); border-color: rgba(0,255,148,.3);  background: rgba(0,255,148,.08); }
+  .btn-dl:hover { opacity: .8; transform: translateY(-1px); }
+  .btn-dl:disabled { opacity: .3; cursor: not-allowed; transform: none; }
+
+  /* Charts stack */
+  .charts-stack { display: flex; flex-direction: column; gap: 16px; }
+  .chart-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+  .chart-card .card-head { padding: 12px 16px; }
+  .chart-card canvas { max-height: 180px; }
+
+  /* Results table */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  thead th {
+    padding: 10px 14px; text-align: left;
+    background: var(--card2); color: var(--muted);
+    font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+    border-bottom: 1px solid var(--border);
+  }
+  tbody tr { border-bottom: 1px solid var(--border); transition: background .1s; }
+  tbody tr:hover { background: var(--card2); }
+  tbody td { padding: 10px 14px; }
+  .conf-pill {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; font-family: var(--mono);
+  }
+  .conf-high  { background: rgba(0,255,148,.12);  color: var(--green); }
+  .conf-mid   { background: rgba(255,184,0,.12);  color: var(--amber); }
+  .conf-low   { background: rgba(255,69,96,.12);  color: var(--red); }
+
+  /* Empty state */
+  .empty-state {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-height: 300px; gap: 12px; color: var(--muted);
+  }
+  .empty-state .es-icon { font-size: 40px; opacity: .4; }
+  .empty-state p { font-size: 13px; }
+
+  /* Toast */
+  .toast {
+    position: fixed; bottom: 24px; right: 24px;
+    padding: 12px 20px; border-radius: 10px;
+    background: var(--card2); border: 1px solid var(--border);
+    font-size: 13px; font-weight: 500;
+    transform: translateY(80px); opacity: 0;
+    transition: all .3s; z-index: 999;
+  }
+  .toast.show { transform: translateY(0); opacity: 1; }
+  .toast.error { border-color: var(--red); color: var(--red); }
+  .toast.success { border-color: var(--green); color: var(--green); }
+
+  @media (max-width: 900px) {
+    .shell { grid-template-columns: 1fr; grid-template-rows: 64px auto 1fr; }
+    .sidebar { border-right: none; border-bottom: 1px solid var(--border); }
+    .mid-row { grid-template-columns: 1fr; }
+    .gauge-row { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="shell">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div style="width:120px;"></div>
+    <div class="topbar-brand" style="flex-direction:column;align-items:center;gap:2px;">
+      <h1><span>Trio</span>OCR</h1>
+      <p>Setswana &amp; English Text Extraction</p>
+    </div>
+    <div class="topbar-right" style="width:120px;justify-content:flex-end;">
+      <span class="badge badge-cyan">CPU MODE</span>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <div>
+      <div class="section-label">Upload Image</div>
+      <div class="dropzone" id="dropzone">
+        <input type="file" id="fileInput" accept="image/jpeg,.jpg,.jpeg">
+        <label for="fileInput"></label>
+        <div class="dz-title">Drop your image here</div>
+        <div class="dz-sub">or click to browse</div>
+        <div class="dz-tag">JPG ONLY</div>
+      </div>
+      <div class="preview-wrap" id="previewWrap">
+        <img id="previewImg" src="" alt="preview">
+        <div class="preview-name" id="previewName"></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-label">OCR Engines</div>
+      <div class="engine-list">
+        <div class="engine-item active" id="eng-easyocr" onclick="toggleEngine(this)">
+          <div class="e-left">
+            <div class="e-dot"></div>
+            <div>
+              <div class="e-name">EasyOCR</div>
+              <div class="e-conf" id="conf-easyocr">—</div>
+            </div>
+          </div>
+          <div class="toggle"></div>
+        </div>
+        <div class="engine-item active" id="eng-tesseract" onclick="toggleEngine(this)">
+          <div class="e-left">
+            <div class="e-dot"></div>
+            <div>
+              <div class="e-name">Tesseract</div>
+              <div class="e-conf" id="conf-tesseract">—</div>
+            </div>
+          </div>
+          <div class="toggle"></div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-label">Language</div>
+      <div style="display:flex;gap:8px;">
+        <div class="engine-item active" style="flex:1;cursor:default;">
+          <div class="e-left"><div class="e-dot" style="background:var(--green);box-shadow:0 0 6px var(--green)"></div><div class="e-name" style="font-size:12px;">English</div></div>
+        </div>
+        <div class="engine-item active" style="flex:1;cursor:default;">
+          <div class="e-left"><div class="e-dot" style="background:var(--cyan);box-shadow:0 0 6px var(--cyan)"></div><div class="e-name" style="font-size:12px;">Setswana</div></div>
+        </div>
+      </div>
+    </div>
+
+    <button class="btn-run" id="btnRun" disabled onclick="runOCR()">
+      <span id="btnLabel">Select an image first</span>
+      <div class="spinner"></div>
+    </button>
+
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Confidence + stats row -->
+    <div class="gauge-row">
+      <div class="gauge-card">
+        <div class="gauge-wrap">
+          <svg viewBox="0 0 120 120">
+            <circle class="gauge-bg" cx="60" cy="60" r="50"/>
+            <circle class="gauge-fill" id="gaugeFill" cx="60" cy="60" r="50"
+              stroke-dasharray="314" stroke-dashoffset="314" stroke="var(--cyan)"/>
+          </svg>
+          <div class="gauge-label">
+            <div class="gauge-pct" id="gaugePct" style="color:var(--cyan)">0%</div>
+            <div class="gauge-sub">confidence</div>
+          </div>
+        </div>
+        <div class="gauge-title">Avg Confidence</div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card cyan">
+          <div class="s-val" id="statWords">—</div>
+          <div class="s-lbl">Words Extracted</div>
+        </div>
+        <div class="stat-card green">
+          <div class="s-val" id="statRegions">—</div>
+          <div class="s-lbl">Text Regions</div>
+        </div>
+        <div class="stat-card amber">
+          <div class="s-val" id="statChars">—</div>
+          <div class="s-lbl">Characters</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Text output + charts -->
+    <div class="mid-row">
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Extracted Text</h2>
+          <div class="dl-row">
+            <button class="btn-dl pdf"  onclick="downloadAs('pdf')"  disabled id="dlPdf">⬇ PDF</button>
+            <button class="btn-dl docx" onclick="downloadAs('docx')" disabled id="dlDocx">⬇ DOCX</button>
+            <button class="btn-dl txt"  onclick="downloadAs('txt')"  disabled id="dlTxt">⬇ TXT</button>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="text-output empty" id="textOutput">
+            Run OCR on an image to see extracted text here.
+          </div>
+        </div>
+      </div>
+
+      <div class="charts-stack">
+        <div class="chart-card">
+          <div class="card-head"><h2>Confidence by Region</h2></div>
+          <div style="padding:12px 16px 16px;">
+            <canvas id="barChart"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="card-head"><h2>Confidence Bands</h2></div>
+          <div style="padding:12px 16px 16px;">
+            <canvas id="pieChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results table -->
+    <div class="card">
+      <div class="card-head"><h2>Region Results</h2></div>
+      <div class="card-body" style="padding:0;">
+        <div class="table-wrap" id="tableWrap">
+          <div class="empty-state">
+            <div class="es-icon" style="font-size:32px;color:var(--muted);opacity:.3;">[ ]</div>
+            <p>No results yet — upload a JPG and run OCR</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ── State ──────────────────────────────────────────────────────────────────
+let currentFile   = null;
+let currentText   = '';
+let ocrResults    = [];
+let barChartInst  = null;
+let pieChartInst  = null;
+
+// ── File handling ──────────────────────────────────────────────────────────
+const fileInput  = document.getElementById('fileInput');
+const dropzone   = document.getElementById('dropzone');
+const previewWrap= document.getElementById('previewWrap');
+const previewImg = document.getElementById('previewImg');
+const previewName= document.getElementById('previewName');
+const btnRun     = document.getElementById('btnRun');
+const btnLabel   = document.getElementById('btnLabel');
+
+// File input change — primary trigger
+fileInput.addEventListener('change', function() {
+  if (this.files && this.files.length > 0) {
+    handleFile(this.files[0]);
+  }
+});
+
+// Drag and drop
+dropzone.addEventListener('dragover', e => { e.preventDefault(); dropzone.classList.add('drag'); });
+dropzone.addEventListener('dragleave', e => { e.preventDefault(); dropzone.classList.remove('drag'); });
+dropzone.addEventListener('drop', e => {
+  e.preventDefault();
+  dropzone.classList.remove('drag');
+  const f = e.dataTransfer.files[0];
+  if (f) handleFile(f);
+});
+
+function handleFile(file) {
+  if (!file) return;
+
+  // Accept jpg/jpeg by extension or MIME type
+  const validExt  = /\.(jpg|jpeg)$/i.test(file.name);
+  const validMime = file.type === 'image/jpeg';
+  if (!validExt && !validMime) {
+    showToast('Only JPG files are accepted', 'error');
+    fileInput.value = '';
+    return;
+  }
+
+  currentFile = file;
+
+  // Show preview
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    previewImg.src = e.target.result;
+    previewWrap.style.display = 'block';
+  };
+  reader.readAsDataURL(file);
+
+  previewName.textContent = file.name;
+
+  // Enable run button
+  btnRun.disabled = false;
+  btnLabel.textContent = 'Extract Text';
+  showToast('Image loaded — click Extract Text', 'success');
+}
+
+function toggleEngine(el) {
+  el.classList.toggle('active');
+}
+
+// ── OCR simulation (replace readTextFromImage with real API call) ──────────
+function runOCR() {
+  if (!currentFile) return;
+  setLoading(true);
+  ocrResults  = [];
+  currentText = '';
+  // Pass file directly — no need to decode image first for demo/backend call
+  simulateOCR(currentFile);
+}
+
+function simulateOCR(file) {
+  // ── TO CONNECT TO YOUR PYTHON BACKEND ─────────────────────────────────────
+  // Replace everything inside the setTimeout block with:
+  //
+  //   const formData = new FormData();
+  //   formData.append('image', file);
+  //   fetch('http://127.0.0.1:5000/ocr', { method: 'POST', body: formData })
+  //     .then(r => r.json())
+  //     .then(data => applyResults(data.regions, data.full_text))
+  //     .catch(err => { showToast('Server error: ' + err.message, 'error'); setLoading(false); });
+  //
+  // Backend JSON format:
+  //   { regions: [{text, confidence, engine}], full_text: "..." }
+  // ──────────────────────────────────────────────────────────────────────────
+
+  setTimeout(() => {
+    const activeEngines = [];
+    if (document.getElementById('eng-easyocr').classList.contains('active'))   activeEngines.push('EasyOCR');
+    if (document.getElementById('eng-tesseract').classList.contains('active')) activeEngines.push('Tesseract');
+
+    if (!activeEngines.length) {
+      showToast('Enable at least one engine', 'error');
+      setLoading(false); return;
+    }
+
+    const demo = [
+      { text: "Dumelang, ke a go amogela mo sekolong.",      confidence: 0.91, engine: "EasyOCR" },
+      { text: "Setswana ke puo ya Botswana.",                 confidence: 0.87, engine: "EasyOCR" },
+      { text: "The Department of Computer Science",           confidence: 0.95, engine: "Tesseract" },
+      { text: "Industrial Attachment Programme 2026",         confidence: 0.93, engine: "Tesseract" },
+      { text: "Optical Character Recognition Project",        confidence: 0.88, engine: "EasyOCR" },
+      { text: "Motswana mongwe le mongwe o na le tshwanelo",  confidence: 0.72, engine: "EasyOCR" },
+      { text: "ya go bua puo ya gagwe.",                      confidence: 0.68, engine: "EasyOCR" },
+      { text: "University of Botswana",                       confidence: 0.96, engine: "Tesseract" },
+      { text: "Automated training pipeline",                  confidence: 0.54, engine: "EasyOCR" },
+      { text: "Ground truth extraction",                      confidence: 0.61, engine: "Tesseract" },
+    ];
+
+    const results = demo.filter(r => activeEngines.includes(r.engine));
+    applyResults(results, results.map(r => r.text).join('\n'));
+  }, 1200);
+}
+
+function applyResults(regions, fullText) {
+  if (!regions || !regions.length) {
+    showToast('No text detected in image', 'error');
+    setLoading(false); return;
+  }
+
+  ocrResults  = regions;
+  currentText = fullText;
+
+  // Update per-engine confidence badges
+  const easy = ocrResults.filter(r => r.engine === 'EasyOCR');
+  const tess = ocrResults.filter(r => r.engine === 'Tesseract');
+  if (easy.length) document.getElementById('conf-easyocr').textContent =
+    'avg ' + pct(easy.reduce((s,r) => s + r.confidence, 0) / easy.length);
+  if (tess.length) document.getElementById('conf-tesseract').textContent =
+    'avg ' + pct(tess.reduce((s,r) => s + r.confidence, 0) / tess.length);
+
+  // Render text panel
+  const out = document.getElementById('textOutput');
+  out.classList.remove('empty');
+  out.textContent = currentText;
+
+  // Stats
+  const avgConf = ocrResults.reduce((s,r) => s + r.confidence, 0) / ocrResults.length;
+  const words   = ocrResults.reduce((s,r) => s + r.text.trim().split(/\s+/).filter(Boolean).length, 0);
+  const chars   = ocrResults.reduce((s,r) => s + r.text.length, 0);
+  document.getElementById('statWords').textContent   = words;
+  document.getElementById('statRegions').textContent = ocrResults.length;
+  document.getElementById('statChars').textContent   = chars;
+
+  // Gauge
+  animateGauge(avgConf);
+
+  // Enable downloads
+  ['dlPdf','dlDocx','dlTxt'].forEach(id => document.getElementById(id).disabled = false);
+
+  // Charts & table
+  renderBarChart();
+  renderPieChart();
+  renderTable();
+
+  setLoading(false);
+  showToast('Extraction complete — ' + ocrResults.length + ' regions found', 'success');
+}
+
+
+
+// ── Gauge ──────────────────────────────────────────────────────────────────
+function animateGauge(conf) {
+  const circ  = 2 * Math.PI * 50;   // r=50
+  const fill  = document.getElementById('gaugeFill');
+  const pctEl = document.getElementById('gaugePct');
+  const offset = circ * (1 - conf);
+  const color  = conf >= .8 ? 'var(--green)' : conf >= .6 ? 'var(--amber)' : 'var(--red)';
+
+  fill.style.stroke = color;
+  fill.style.strokeDashoffset = offset;
+  pctEl.style.color = color;
+
+  // Count-up animation
+  let start = 0, target = Math.round(conf * 100), step = target / 40;
+  const t = setInterval(() => {
+    start = Math.min(start + step, target);
+    pctEl.textContent = Math.round(start) + '%';
+    if (start >= target) clearInterval(t);
+  }, 25);
+}
+
+// ── Bar chart ──────────────────────────────────────────────────────────────
+function renderBarChart() {
+  const labels = ocrResults.map((_, i) => `R${i+1}`);
+  const data   = ocrResults.map(r => Math.round(r.confidence * 100));
+  const colors = data.map(v => v >= 80 ? '#00FF94' : v >= 60 ? '#FFB800' : '#FF4560');
+
+  if (barChartInst) barChartInst.destroy();
+  barChartInst = new Chart(document.getElementById('barChart'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [{ data, backgroundColor: colors, borderRadius: 4, borderSkipped: false }]
+    },
+    options: {
+      responsive: true,
+      plugins: { legend: { display: false }, tooltip: {
+        callbacks: { label: ctx => ` ${ctx.raw}% — "${ocrResults[ctx.dataIndex].text.slice(0,30)}..."` }
+      }},
+      scales: {
+        x: { grid: { color: '#1E2D45' }, ticks: { color: '#5A6A85', font: { family: 'Space Grotesk', size: 10 } } },
+        y: { min: 0, max: 100, grid: { color: '#1E2D45' },
+             ticks: { color: '#5A6A85', font: { family: 'Space Grotesk', size: 10 }, callback: v => v+'%' } }
+      }
+    }
+  });
+}
+
+// ── Pie chart ──────────────────────────────────────────────────────────────
+function renderPieChart() {
+  const high = ocrResults.filter(r=>r.confidence>=.8).length;
+  const mid  = ocrResults.filter(r=>r.confidence>=.6&&r.confidence<.8).length;
+  const low  = ocrResults.filter(r=>r.confidence<.6).length;
+
+  if (pieChartInst) pieChartInst.destroy();
+  pieChartInst = new Chart(document.getElementById('pieChart'), {
+    type: 'doughnut',
+    data: {
+      labels: ['High (≥80%)', 'Medium (60–79%)', 'Low (<60%)'],
+      datasets: [{
+        data: [high, mid, low],
+        backgroundColor: ['#00FF94','#FFB800','#FF4560'],
+        borderColor: '#111827', borderWidth: 2,
+        hoverOffset: 4
+      }]
+    },
+    options: {
+      responsive: true, cutout: '65%',
+      plugins: {
+        legend: { position: 'bottom',
+          labels: { color: '#5A6A85', font: { family: 'Space Grotesk', size: 10 }, boxWidth: 10, padding: 12 }
+        }
+      }
+    }
+  });
+}
+
+// ── Table ──────────────────────────────────────────────────────────────────
+function renderTable() {
+  const wrap = document.getElementById('tableWrap');
+  const rows = ocrResults.map((r, i) => {
+    const c = r.confidence;
+    const cls = c>=.8 ? 'conf-high' : c>=.6 ? 'conf-mid' : 'conf-low';
+    return `<tr>
+      <td style="color:var(--muted);font-family:var(--mono)">R${String(i+1).padStart(2,'0')}</td>
+      <td style="max-width:320px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escHtml(r.text)}</td>
+      <td><span class="conf-pill ${cls}">${pct(c)}</span></td>
+      <td style="color:var(--muted)">${r.engine}</td>
+      <td style="color:var(--muted);font-family:var(--mono)">${r.text.split(/\s+/).filter(Boolean).length}</td>
+    </tr>`;
+  }).join('');
+
+  wrap.innerHTML = `<table>
+    <thead><tr>
+      <th>#</th><th>Text</th><th>Confidence</th><th>Engine</th><th>Words</th>
+    </tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+// ── Downloads ──────────────────────────────────────────────────────────────
+function downloadAs(fmt) {
+  if (!currentText) return;
+  const filename = (currentFile?.name.replace(/\.[^.]+$/, '') || 'ocr_result');
+
+  if (fmt === 'txt') {
+    const blob = new Blob([currentText], {type:'text/plain'});
+    triggerDownload(blob, filename + '.txt');
+
+  } else if (fmt === 'pdf') {
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF({ unit:'mm', format:'a4' });
+    doc.setFont('helvetica','normal');
+    doc.setFontSize(11);
+    const margin = 20, maxW = 170, lineH = 7;
+    let y = 20;
+    doc.setFontSize(14); doc.setFont('helvetica','bold');
+    doc.text('OCR Extracted Text', margin, y); y += 10;
+    doc.setFontSize(9); doc.setFont('helvetica','normal');
+    doc.setTextColor(120,130,150);
+    doc.text(`File: ${currentFile?.name || 'unknown'}   |   Regions: ${ocrResults.length}   |   ${new Date().toLocaleString()}`, margin, y);
+    y += 10; doc.setTextColor(0,0,0); doc.setFontSize(11);
+
+    currentText.split('\n').forEach(line => {
+      const wrapped = doc.splitTextToSize(line || ' ', maxW);
+      wrapped.forEach(wl => {
+        if (y > 270) { doc.addPage(); y = 20; }
+        doc.text(wl, margin, y); y += lineH;
+      });
+    });
+    doc.save(filename + '.pdf');
+
+  } else if (fmt === 'docx') {
+    // Build minimal OOXML docx in-browser
+    const body = currentText.split('\n')
+      .map(line => `<w:p><w:r><w:t xml:space="preserve">${escXml(line)}</w:t></w:r></w:p>`)
+      .join('');
+
+    const docXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:pPr><w:jc w:val="center"/></w:pPr>
+<w:r><w:rPr><w:b/><w:sz w:val="28"/></w:rPr><w:t>OCR Extracted Text</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:color w:val="888888"/><w:sz w:val="18"/></w:rPr>
+<w:t>Source: ${escXml(currentFile?.name||'unknown')} | ${new Date().toLocaleString()}</w:t></w:r></w:p>
+<w:p></w:p>${body}
+</w:body></w:document>`;
+
+    const rels = `<?xml version="1.0"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+    const wordRels = `<?xml version="1.0"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"></Relationships>`;
+    const contentTypes = `<?xml version="1.0"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+
+    buildZip({ 
+      '[Content_Types].xml': contentTypes,
+      '_rels/.rels': rels,
+      'word/document.xml': docXml,
+      'word/_rels/document.xml.rels': wordRels
+    }, filename + '.docx');
+  }
+  showToast(`Downloaded as ${fmt.toUpperCase()}`, 'success');
+}
+
+// ── Minimal ZIP builder (no external lib needed) ───────────────────────────
+function buildZip(files, zipName) {
+  const entries = [], centralDir = [];
+  let offset = 0;
+
+  function crc32(str) {
+    let crc = -1;
+    const bytes = new TextEncoder().encode(str);
+    for (const b of bytes) { crc = (crc >>> 8) ^ crc32Table[(crc ^ b) & 0xFF]; }
+    return (crc ^ -1) >>> 0;
+  }
+  // Build CRC table
+  const crc32Table = (() => {
+    const t = new Uint32Array(256);
+    for (let i = 0; i < 256; i++) {
+      let c = i;
+      for (let j = 0; j < 8; j++) c = c&1 ? 0xEDB88320^(c>>>1) : c>>>1;
+      t[i] = c;
+    }
+    return t;
+  })();
+
+  for (const [name, content] of Object.entries(files)) {
+    const enc   = new TextEncoder().encode(content);
+    const crc   = crc32(content);
+    const nameB = new TextEncoder().encode(name);
+    const local = new Uint8Array(30 + nameB.length + enc.length);
+    const dv    = new DataView(local.buffer);
+    dv.setUint32(0,  0x504B0304, true); // signature
+    dv.setUint16(4,  20, true);          // version
+    dv.setUint16(6,  0, true);           // flags
+    dv.setUint16(8,  0, true);           // compression (stored)
+    dv.setUint16(10, 0, true);           // mod time
+    dv.setUint16(12, 0, true);           // mod date
+    dv.setUint32(14, crc, true);
+    dv.setUint32(18, enc.length, true);
+    dv.setUint32(22, enc.length, true);
+    dv.setUint16(26, nameB.length, true);
+    dv.setUint16(28, 0, true);
+    local.set(nameB, 30);
+    local.set(enc,   30 + nameB.length);
+    entries.push(local);
+
+    // Central dir entry
+    const cd = new Uint8Array(46 + nameB.length);
+    const dv2 = new DataView(cd.buffer);
+    dv2.setUint32(0,  0x504B0102, true);
+    dv2.setUint16(4,  20, true); dv2.setUint16(6, 20, true);
+    dv2.setUint16(10, 0, true); dv2.setUint16(12, 0, true); dv2.setUint16(14, 0, true);
+    dv2.setUint32(16, crc, true);
+    dv2.setUint32(20, enc.length, true); dv2.setUint32(24, enc.length, true);
+    dv2.setUint16(28, nameB.length, true);
+    dv2.setUint16(32, 0, true); dv2.setUint16(34, 0, true); dv2.setUint16(36, 0, true);
+    dv2.setUint32(42, offset, true);
+    cd.set(nameB, 46);
+    centralDir.push(cd);
+    offset += local.length;
+  }
+
+  const cdSize = centralDir.reduce((s,c)=>s+c.length,0);
+  const eocd = new Uint8Array(22);
+  const dve = new DataView(eocd.buffer);
+  dve.setUint32(0,  0x504B0506, true);
+  dve.setUint16(4,  0, true); dve.setUint16(6, 0, true);
+  dve.setUint16(8,  entries.length, true); dve.setUint16(10, entries.length, true);
+  dve.setUint32(12, cdSize, true); dve.setUint32(16, offset, true);
+  dve.setUint16(20, 0, true);
+
+  const all = [...entries, ...centralDir, eocd];
+  const total = all.reduce((s,a)=>s+a.length,0);
+  const out = new Uint8Array(total);
+  let pos = 0;
+  for (const a of all) { out.set(a, pos); pos += a.length; }
+  triggerDownload(new Blob([out], {type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}), zipName);
+}
+
+function triggerDownload(blob, name) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+// ── Helpers ────────────────────────────────────────────────────────────────
+function pct(v) { return Math.round(v*100) + '%'; }
+function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function escXml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+function setLoading(on) {
+  btnRun.disabled = on;
+  btnRun.classList.toggle('loading', on);
+  btnLabel.textContent = on ? 'Extracting...' : 'Extract Text';
+}
+
+function showToast(msg, type='') {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.className = 'toast show ' + type;
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+</script>
+</body>
+</html>

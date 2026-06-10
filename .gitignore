@@ -1,0 +1,10 @@
+training_data/easyocr/*.png
+training_data/tesseract/*.tif
+training_data/tesseract/*.tr
+*.pth
+*.traineddata
+__pycache__/
+*.pyc
+.easyocr/
+input_images/
+output/
