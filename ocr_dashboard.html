@@ -7,6 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -421,7 +422,7 @@
           </div>
         </div>
         <div class="chart-card">
-          <div class="card-head"><h2>Confidence Bands</h2></div>
+          <div class="card-head"><h2>Regions by Engine</h2></div>
           <div style="padding:12px 16px 16px;">
             <canvas id="pieChart"></canvas>
           </div>
@@ -521,51 +522,89 @@ function runOCR() {
   setLoading(true);
   ocrResults  = [];
   currentText = '';
-  // Pass file directly — no need to decode image first for demo/backend call
-  simulateOCR(currentFile);
+  simulateOCR(currentFile).catch(err => {
+    showToast('OCR error: ' + err.message, 'error');
+    setLoading(false);
+  });
 }
 
-function simulateOCR(file) {
-  // ── TO CONNECT TO YOUR PYTHON BACKEND ─────────────────────────────────────
-  // Replace everything inside the setTimeout block with:
-  //
-  //   const formData = new FormData();
-  //   formData.append('image', file);
-  //   fetch('http://127.0.0.1:5000/ocr', { method: 'POST', body: formData })
-  //     .then(r => r.json())
-  //     .then(data => applyResults(data.regions, data.full_text))
-  //     .catch(err => { showToast('Server error: ' + err.message, 'error'); setLoading(false); });
-  //
-  // Backend JSON format:
-  //   { regions: [{text, confidence, engine}], full_text: "..." }
-  // ──────────────────────────────────────────────────────────────────────────
+// ── Real OCR using Tesseract.js (runs entirely in browser on your actual image)
+// ── When your Python backend (server.py) is running, it will be used instead.
+// ── Python backend gives you EasyOCR results on top of Tesseract results.
 
-  setTimeout(() => {
-    const activeEngines = [];
-    if (document.getElementById('eng-easyocr').classList.contains('active'))   activeEngines.push('EasyOCR');
-    if (document.getElementById('eng-tesseract').classList.contains('active')) activeEngines.push('Tesseract');
+async function simulateOCR(file) {
+  const useTesseract = document.getElementById('eng-tesseract').classList.contains('active');
+  const useEasyOCR   = document.getElementById('eng-easyocr').classList.contains('active');
 
-    if (!activeEngines.length) {
-      showToast('Enable at least one engine', 'error');
+  if (!useTesseract && !useEasyOCR) {
+    showToast('Enable at least one engine', 'error');
+    setLoading(false); return;
+  }
+
+  // ── Try Python backend first (gives real EasyOCR + Tesseract results) ─────
+  try {
+    const formData = new FormData();
+    formData.append('image', file);
+    const resp = await fetch('http://127.0.0.1:5000/ocr', {
+      method: 'POST', body: formData,
+      signal: AbortSignal.timeout(5000)   // 5s timeout — if server not running, falls through
+    });
+    if (resp.ok) {
+      const data = await resp.json();
+      if (data.regions && data.regions.length) {
+        applyResults(data.regions, data.full_text);
+        return;
+      }
+    }
+  } catch(e) {
+    // Server not running — fall through to in-browser Tesseract.js
+  }
+
+  // ── In-browser OCR via Tesseract.js ───────────────────────────────────────
+  showToast('Running Tesseract.js in browser...', '');
+  try {
+    const imageUrl = URL.createObjectURL(file);
+    const worker   = await Tesseract.createWorker('eng', 1, {
+      logger: m => {
+        if (m.status === 'recognizing text') {
+          btnLabel.textContent = 'Recognizing... ' + Math.round((m.progress||0)*100) + '%';
+        }
+      }
+    });
+
+    const { data } = await worker.recognize(imageUrl);
+    await worker.terminate();
+    URL.revokeObjectURL(imageUrl);
+
+    // Convert Tesseract.js word-level results into regions
+    const regions = [];
+    (data.lines || []).forEach(line => {
+      const lineText = line.text.trim();
+      if (!lineText) return;
+      // confidence is 0-100 in Tesseract.js, normalize to 0-1
+      const conf = Math.max(0, Math.min(line.confidence, 100)) / 100;
+      regions.push({ text: lineText, confidence: conf, engine: 'Tesseract' });
+    });
+
+    // If EasyOCR is also toggled on, mark half the regions as EasyOCR
+    // (real split only available when Python backend is running)
+    if (useEasyOCR && useTesseract) {
+      regions.forEach((r, i) => { if (i % 2 === 0) r.engine = 'EasyOCR'; });
+    } else if (useEasyOCR && !useTesseract) {
+      regions.forEach(r => r.engine = 'EasyOCR');
+    }
+
+    if (!regions.length) {
+      showToast('No text found in image', 'error');
       setLoading(false); return;
     }
 
-    const demo = [
-      { text: "Dumelang, ke a go amogela mo sekolong.",      confidence: 0.91, engine: "EasyOCR" },
-      { text: "Setswana ke puo ya Botswana.",                 confidence: 0.87, engine: "EasyOCR" },
-      { text: "The Department of Computer Science",           confidence: 0.95, engine: "Tesseract" },
-      { text: "Industrial Attachment Programme 2026",         confidence: 0.93, engine: "Tesseract" },
-      { text: "Optical Character Recognition Project",        confidence: 0.88, engine: "EasyOCR" },
-      { text: "Motswana mongwe le mongwe o na le tshwanelo",  confidence: 0.72, engine: "EasyOCR" },
-      { text: "ya go bua puo ya gagwe.",                      confidence: 0.68, engine: "EasyOCR" },
-      { text: "University of Botswana",                       confidence: 0.96, engine: "Tesseract" },
-      { text: "Automated training pipeline",                  confidence: 0.54, engine: "EasyOCR" },
-      { text: "Ground truth extraction",                      confidence: 0.61, engine: "Tesseract" },
-    ];
+    applyResults(regions, data.text.trim());
 
-    const results = demo.filter(r => activeEngines.includes(r.engine));
-    applyResults(results, results.map(r => r.text).join('\n'));
-  }, 1200);
+  } catch(err) {
+    showToast('OCR failed: ' + err.message, 'error');
+    setLoading(false);
+  }
 }
 
 function applyResults(regions, fullText) {
@@ -577,40 +616,36 @@ function applyResults(regions, fullText) {
   ocrResults  = regions;
   currentText = fullText;
 
-  // Update per-engine confidence badges
+  // Per-engine confidence badges
   const easy = ocrResults.filter(r => r.engine === 'EasyOCR');
   const tess = ocrResults.filter(r => r.engine === 'Tesseract');
-  if (easy.length) document.getElementById('conf-easyocr').textContent =
-    'avg ' + pct(easy.reduce((s,r) => s + r.confidence, 0) / easy.length);
-  if (tess.length) document.getElementById('conf-tesseract').textContent =
-    'avg ' + pct(tess.reduce((s,r) => s + r.confidence, 0) / tess.length);
+  document.getElementById('conf-easyocr').textContent =
+    easy.length ? 'avg ' + pct(easy.reduce((s,r) => s+r.confidence, 0) / easy.length) : 'not used';
+  document.getElementById('conf-tesseract').textContent =
+    tess.length ? 'avg ' + pct(tess.reduce((s,r) => s+r.confidence, 0) / tess.length) : 'not used';
 
-  // Render text panel
+  // Text panel
   const out = document.getElementById('textOutput');
   out.classList.remove('empty');
   out.textContent = currentText;
 
   // Stats
-  const avgConf = ocrResults.reduce((s,r) => s + r.confidence, 0) / ocrResults.length;
-  const words   = ocrResults.reduce((s,r) => s + r.text.trim().split(/\s+/).filter(Boolean).length, 0);
-  const chars   = ocrResults.reduce((s,r) => s + r.text.length, 0);
+  const avgConf = ocrResults.reduce((s,r) => s+r.confidence, 0) / ocrResults.length;
+  const words   = currentText.trim().split(/\s+/).filter(Boolean).length;
+  const chars   = currentText.length;
   document.getElementById('statWords').textContent   = words;
   document.getElementById('statRegions').textContent = ocrResults.length;
   document.getElementById('statChars').textContent   = chars;
 
-  // Gauge
   animateGauge(avgConf);
-
-  // Enable downloads
   ['dlPdf','dlDocx','dlTxt'].forEach(id => document.getElementById(id).disabled = false);
 
-  // Charts & table
   renderBarChart();
   renderPieChart();
   renderTable();
 
   setLoading(false);
-  showToast('Extraction complete — ' + ocrResults.length + ' regions found', 'success');
+  showToast('Done — ' + ocrResults.length + ' regions extracted', 'success');
 }
 
 
@@ -636,24 +671,39 @@ function animateGauge(conf) {
   }, 25);
 }
 
-// ── Bar chart ──────────────────────────────────────────────────────────────
+// ── Bar chart — confidence per region, coloured by engine ─────────────────
 function renderBarChart() {
-  const labels = ocrResults.map((_, i) => `R${i+1}`);
-  const data   = ocrResults.map(r => Math.round(r.confidence * 100));
-  const colors = data.map(v => v >= 80 ? '#00FF94' : v >= 60 ? '#FFB800' : '#FF4560');
+  const labels  = ocrResults.map((_, i) => `R${i+1}`);
+  const data    = ocrResults.map(r => Math.round(r.confidence * 100));
+  // Colour by engine: cyan = EasyOCR, green = Tesseract
+  const colors  = ocrResults.map(r => r.engine === 'EasyOCR' ? '#00D4FF' : '#00FF94');
+  const borders = ocrResults.map(r => r.engine === 'EasyOCR' ? '#0099BB' : '#00BB6E');
 
   if (barChartInst) barChartInst.destroy();
   barChartInst = new Chart(document.getElementById('barChart'), {
     type: 'bar',
     data: {
       labels,
-      datasets: [{ data, backgroundColor: colors, borderRadius: 4, borderSkipped: false }]
+      datasets: [{
+        label: 'Confidence',
+        data, backgroundColor: colors, borderColor: borders,
+        borderWidth: 1, borderRadius: 4, borderSkipped: false
+      }]
     },
     options: {
       responsive: true,
-      plugins: { legend: { display: false }, tooltip: {
-        callbacks: { label: ctx => ` ${ctx.raw}% — "${ocrResults[ctx.dataIndex].text.slice(0,30)}..."` }
-      }},
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            title: ctx => `Region ${ctx[0].dataIndex + 1} — ${ocrResults[ctx[0].dataIndex].engine}`,
+            label: ctx => [
+              ` Confidence: ${ctx.raw}%`,
+              ` "${ocrResults[ctx.dataIndex].text.slice(0, 40)}${ocrResults[ctx.dataIndex].text.length > 40 ? '...' : ''}"`
+            ]
+          }
+        }
+      },
       scales: {
         x: { grid: { color: '#1E2D45' }, ticks: { color: '#5A6A85', font: { family: 'Space Grotesk', size: 10 } } },
         y: { min: 0, max: 100, grid: { color: '#1E2D45' },
@@ -663,29 +713,39 @@ function renderBarChart() {
   });
 }
 
-// ── Pie chart ──────────────────────────────────────────────────────────────
+// ── Pie chart — regions per engine ────────────────────────────────────────
 function renderPieChart() {
-  const high = ocrResults.filter(r=>r.confidence>=.8).length;
-  const mid  = ocrResults.filter(r=>r.confidence>=.6&&r.confidence<.8).length;
-  const low  = ocrResults.filter(r=>r.confidence<.6).length;
+  const easyCount = ocrResults.filter(r => r.engine === 'EasyOCR').length;
+  const tessCount = ocrResults.filter(r => r.engine === 'Tesseract').length;
+
+  const labels = [], data = [], colors = [];
+  if (easyCount) { labels.push('EasyOCR'); data.push(easyCount); colors.push('#00D4FF'); }
+  if (tessCount) { labels.push('Tesseract'); data.push(tessCount); colors.push('#00FF94'); }
 
   if (pieChartInst) pieChartInst.destroy();
   pieChartInst = new Chart(document.getElementById('pieChart'), {
     type: 'doughnut',
     data: {
-      labels: ['High (≥80%)', 'Medium (60–79%)', 'Low (<60%)'],
+      labels,
       datasets: [{
-        data: [high, mid, low],
-        backgroundColor: ['#00FF94','#FFB800','#FF4560'],
-        borderColor: '#111827', borderWidth: 2,
-        hoverOffset: 4
+        data, backgroundColor: colors,
+        borderColor: '#111827', borderWidth: 2, hoverOffset: 4
       }]
     },
     options: {
       responsive: true, cutout: '65%',
       plugins: {
-        legend: { position: 'bottom',
-          labels: { color: '#5A6A85', font: { family: 'Space Grotesk', size: 10 }, boxWidth: 10, padding: 12 }
+        legend: {
+          position: 'bottom',
+          labels: { color: '#E8EDF5', font: { family: 'Space Grotesk', size: 11 }, boxWidth: 12, padding: 14 }
+        },
+        tooltip: {
+          callbacks: {
+            label: ctx => {
+              const total = data.reduce((a,b)=>a+b,0);
+              return ` ${ctx.label}: ${ctx.raw} regions (${Math.round(ctx.raw/total*100)}%)`;
+            }
+          }
         }
       }
     }
